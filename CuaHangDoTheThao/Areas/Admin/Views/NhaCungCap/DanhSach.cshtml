@@ -1,0 +1,67 @@
+﻿@model IEnumerable<CuaHangDoTheThao.Models.NhaCungCap>
+
+@{
+    ViewBag.Title = "Danh sách nhà cung cấp";
+    Layout = "~/Areas/Admin/Views/Shared/_Layout_admin.cshtml";
+}
+
+<div class="container" style="margin:100px 0px;">
+    <div class="row">
+        <div class="col-md-12">
+            <h3>Danh sách nhà cung cấp</h3>
+            <p>
+                <a href="~/Admin/NhaCungCap/Create" style="float:right;font-size:25px;">Thêm mới</a>
+            </p>
+            <table class="styled-table">
+        <thead>
+            <tr>
+                <th>Tên nhà cung cấp</th>
+                <th>Email</th>
+                <th>Số điện thoại</th>
+                <th>Địa chỉ</th>
+                <th>Hành động</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@Html.DisplayFor(modelItem => item.TenNhaCungCap)</td>
+                    <td>@Html.DisplayFor(modelItem => item.Email)</td>
+                    <td>@Html.DisplayFor(modelItem => item.SoDienThoai)</td>
+                    <td>@Html.DisplayFor(modelItem => item.DiaChi)</td>
+                    <td>
+                        <a href="~/Admin/NhaCungCap/Edit?id=@item.IDNCC" class="action-link">Sửa</a>
+                        <a href="#" onclick="xoaNCC(@item.IDNCC)" class="action-link">Xóa</a>
+                        <a href="~/Admin/NhaCungCap/Detail?id=@item.IDNCC" class="action-link">Chi tiết</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+        </div>
+    </div>
+</div>
+@section script{
+    <script>
+        var xoaNCC= function(id)
+        {
+            if (confirm("Bạn có muốn xóa hay không") == true) {
+                location.href = '/Admin/NhaCungCap/Delete?id=' + id;
+            }
+        }
+    </script>
+}
+@section search{
+    <li class="sidebar-search">
+        <form action="~/Admin/NhaCungCap/DanhSach" method="post" class="input-group custom-search-form">
+            <input type="text" class="form-control" name="name" placeholder="Search..." autocomplete="off">
+            <span class="input-group-btn">
+                <button class="btn btn-primary" type="submit">
+                    <i class="fa fa-search"></i>
+                </button>
+            </span>
+        </form>
+        <!-- /input-group -->
+    </li>
+}

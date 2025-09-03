@@ -1,0 +1,300 @@
+﻿@model CuaHangDoTheThao.Models.Cart
+@using CuaHangDoTheThao.Models;
+
+@{
+    ViewBag.Title = "Giỏ Hàng";
+    Layout = "~/Views/Shared/layout.cshtml";
+    EASportStoreEntities db = new EASportStoreEntities();
+}
+
+<style>
+    /* Card container */
+    .card {
+        margin-top: 20px;
+        background-color: #f9f9f9;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+    }
+
+    /* Title */
+    /* Title */
+    .title h4 {
+        color: #333;
+        text-align: center; /* Căn giữa */
+        font-size: 20px; /* Kích thước lớn hơn */
+        font-weight: bold; /* Đậm */
+        text-transform: uppercase; /* Chuyển đổi thành chữ in hoa */
+    }
+
+    /* Cart item row */
+    .cart .row {
+        margin-bottom: 15px;
+    }
+
+        /* Cart item image */
+        .cart .row img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* Cart item details */
+        .cart .row .main {
+            align-items: center;
+        }
+
+        /* Cart item price */
+        .cart .row .price {
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+    /* Back to shop link */
+    .back-to-shop {
+        margin-top: 20px;
+    }
+
+    /* Summary container */
+    .summary {
+        background-color: #fff;
+        border-radius: 10px;
+        padding: 20px;
+        box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+    }
+
+        /* Summary title */
+        .summary h4 {
+            background-color: #f9f9f9;
+            border-radius: 10px;
+            padding: 10px;
+            margin-bottom: 20px;
+            font-size: 18px;
+            font-weight: bold;
+            text-align: center;
+            color: #333;
+        }
+
+        /* Summary total row */
+        .summary .row {
+            margin-bottom: 10px;
+        }
+
+            /* Summary total price */
+            .summary .row .price {
+                font-size: 18px;
+                font-weight: bold;
+            }
+
+    /* Shipping address dropdown */
+    summary select {
+        margin-bottom: 10px;
+        width: 100%;
+        padding: 5px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        background-color: #fff;
+    }
+
+    /* Discount code input */
+    summary input[type="text"] {
+        margin-bottom: 10px;
+        width: 100%;
+        padding: 5px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+
+    /* Checkout button */
+    .summary .btn-outline-primary {
+        display: block;
+        width: 100%;
+        padding: 10px;
+        text-align: center;
+        border: 1px solid #007bff;
+        border-radius: 5px;
+        background-color: #007bff;
+        color: #fff;
+        font-size: 18px;
+        font-weight: bold;
+        text-decoration: none;
+    }
+
+        .summary .btn-outline-primary:hover {
+            background-color: #0056b3;
+        }
+
+    /* CSS cho phần chọn hình thức thanh toán */
+    .form-control1 {
+        height: 50px; /* Chiều cao phần chọn */
+        border: 1px solid #ccc; /* Viền bao quanh */
+        border-radius: 5px; /* Đường viền cong */
+        padding: 10px; /* Khoảng cách từ nội dung đến viền */
+        font-size: 16px; /* Kích thước chữ */
+        text-align:center;
+    }
+
+
+
+    /* CSS cho các hình thức thanh toán cụ thể */
+    .mbanking {
+
+        text-align: left;
+        padding-left: 40px; /* Để chừa khoảng trống phía trước văn bản */
+    }
+
+    .momo {
+        font-weight: bold;
+        background-color: #af1a71;
+        color: white;
+        text-align: left;
+    }
+
+    .zalopay {
+        text-align:left;
+        font-weight: bold;
+        color: white;
+        background-color: #118bca;
+       /* Để chừa khoảng trống phía trước văn bản */
+    }
+</style>
+
+@if (ViewBag.Message != null)
+{
+<div class="alert alert-info">
+    <h2 style="text-align:center;color:red">@ViewBag.Message <img src="~/images/shopping-cart-off-outline-rounded.jpg" /></h2>
+    
+    <a class="text-warning" href="~/SanPham/DanhSachSanPham">&leftarrow; Xem Thêm Sản Phẩm</a>
+</div>
+}
+else
+{
+    <div class="card">
+        <div class="row">
+            <div class="col-md-8 cart">
+                <div class="title">
+                    <div class="row">
+                        <div class="col">
+                            <h4>Giỏ Hàng Của Bạn</h4>
+                        </div>
+                    </div>
+                </div>
+
+                @foreach (var item in Model.Items)
+                {
+
+                    <div class="row border-top border-bottom" style="background-color:antiquewhite;border-radius:7px;border:1px solid rgba(0,0,0,0.2);">
+                        <div class="row main align-items-center">
+                            <div class="col-2">
+                                <img src="@item._giay_shopping.Anhlink" style="width:70px" />
+                            </div>
+                            
+                            <div class="col">
+                                
+                                <div class="row bg-white">
+                                    <a href="~/SanPham/ChiTietSanPham?id=@item._giay_shopping.IDSanPham"><span class="blue">@item._giay_shopping.TenSanPham</span></a>
+                                </div>
+                               
+                                <div class="row text-muted bg-white">
+                                    <a href="~/SanPham/ChiTietSanPham?id=@item._giay_shopping.idLoaiSP">@item._giay_shopping.LoaiSanPham.TenLoaiSP</a>
+                                </div>
+                            </div>
+                            <div class="col" style="margin-left:5px;">
+                                @using (Html.BeginForm("CapNhat_SoLuong", "ShoppingCart"))
+                                {
+                                    <input name="ID_SanPham" type="hidden" value="@item._giay_shopping.IDSanPham" />
+                                    <input name="Quantyti" min="1" style="width:60px" type="number" value="@item._soluong_shopping" /> <br />
+                                    <input type="submit" value="Update" />
+                                }
+                            </div>
+                            <div class="col">
+                                <span class="price">@string.Format("{0:0#,0}", item._giay_shopping.GiaKhuyenMai) đ</span>
+                                <a class="fa-solid fa-trash" href="/ShoppingCart/XoaGioHang/@item._giay_shopping.IDSanPham" 
+                                   onclick="return confirm('Bạn có chắc chắn muốn xóa sản phẩm này khỏi giỏ hàng không?');"></a>
+
+                            </div>
+                        </div>
+                    </div>
+                }
+
+                <div class="back-to-shop">
+                    <a class="nav text-warning" href="~/SanPham/DanhSachSanPham">&leftarrow; Xem Thêm Sản Phẩm</a>
+                </div>
+            </div>
+
+            <div class="col-md-4 summary">
+                <div><h4>Thông Tin Thanh Toán</h4></div>
+                <hr>
+                <div class="row">
+                    <div class="col" style="padding-left:0;">THÀNH TIỀN</div>
+                    <div class="col text-right">
+                        <span class="price">@string.Format("{0:0#,0}", @Model.TongGiaTien()) đ</span>
+                    </div>
+                </div>
+
+                @using (Html.BeginForm("ThanhToanDonHang", "ShoppingCart", FormMethod.Post))
+                {
+                    <div class="form-group">
+                        <label>Tên người nhận</label>
+                        <input name="shipName" class="form-control" />
+                    </div>
+
+                    <div class="form-group">
+                        <label>Địa chỉ</label>
+                        <input name="address" required class="form-control" />
+                    </div>
+
+                    <div class="form-group">
+                        <label>Số điện thoại nhận hàng</label>
+                        <input name="numberphone" required maxlength="10" class="form-control" oninput="validatePhoneNumber(this)" />
+
+                    </div>
+
+                    <div class="form-group">
+                        <label>Email nhận hóa đơn</label>
+                        <input name="emailship" required class="form-control" />
+                    </div>
+
+                    <div class="form-group">
+                        <label>Hình thức thanh toán</label>
+
+                        <select name="idHTTT" class="form-control1">
+                            <option value="1">Thanh toán khi nhận hàng</option>
+                            <option class="mbanking" value="2">Thanh toán mBanking </option>
+                            <option class="momo" value="3">Thanh toán Momo </option>
+                            <option class="zalopay" value="4">Thanh toán ZaloPay </option>
+                        </select>
+                        <i class=""></i>
+                    </div>
+                    
+                    
+                    <div class="row" style="border-top: 1px solid rgba(0,0,0,.1); padding: 2vh 0;">
+                        <div class="col">Tổng Giá :</div>
+                        <div class="col text-right">
+                            <span class="price">@string.Format("{0:0#,0}", @Model.TongGiaTien()) đ</span>
+                        </div>
+                        <button type="submit" class="btn btn-outline-primary">Thanh Toán</button>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+}
+<script>
+    // Hàm để kiểm tra và xử lý khi người dùng nhập vào ô input
+    function validatePhoneNumber(input) {
+        // Biểu thức để kiểm tra chuỗi chỉ chứa số từ 0 đến 9
+        var regex = /^[0-9]+$/;
+        // Kiểm tra nếu giá trị nhập vào không phù hợp với biểu thức
+        if (!regex.test(input.value)) {
+            // Thông báo cảnh báo cho người dùng
+            alert("Vui lòng chỉ nhập số từ 0 đến 9.");
+            // Đặt giá trị của ô input thành rỗng để xóa bỏ các ký tự không hợp lệ
+            input.value = "";
+            // Trả về false để ngăn người dùng nhập tiếp
+            return false;
+        }
+        // Nếu chuỗi nhập vào hợp lệ (chỉ chứa số), trả về true
+        return true;
+    }
+</script>
+

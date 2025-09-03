@@ -1,0 +1,6 @@
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\Common\bin\Debug\Common.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\Common\bin\Debug\Common.pdb
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\Common\obj\Debug\Common.csproj.AssemblyReference.cache
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\Common\obj\Debug\Common.csproj.CoreCompileInputs.cache
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\Common\obj\Debug\Common.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\Common\obj\Debug\Common.pdb

@@ -1,0 +1,109 @@
+﻿@using CuaHangDoTheThao.Models;
+@model CuaHangDoTheThao.Models.SanPham
+
+
+@{
+    ViewBag.Title = "Chi Tiết Sản Phẩm";
+    Layout = "~/Views/Shared/layout.cshtml";
+    EASportStoreEntities db = new EASportStoreEntities();
+    HangSanXuat hangSX = db.HangSanXuats.Find(Model.idHangSanXuat);
+    LoaiSanPham loaisp = db.LoaiSanPhams.Find(Model.idLoaiSP);
+}
+
+
+@if (Model == null)
+{
+    <div class="center_title_bar">Sản Phẩm Không Tồn Tại</div>
+}
+else
+{
+    <div class="center_title_bar">Chi Tiết Sản Phẩm</div>
+    <div class="prod_box_big">
+        <div class="center_prod_box_big">
+            <div class="product_img_big">
+                <a href="javascript:popImage('images/big_pic.jpg','Some Title')" title="header=[Zoom] body=[&nbsp;] fade=[on]">
+                    <img src="images/p3.jpg" alt="" border="0">
+                </a>
+                <div class="thumbs">
+                    <a href="#" title="header=[Thumb1] body=[&nbsp;] fade=[on]">
+                        <img src="~/@Model.Anh" alt="" border="0">
+                    </a>
+
+                </div>
+            </div>
+            <div class="details_big_box">
+
+                <div class="product_title_big ">@Model.TenSanPham</div>
+
+                <div class="specifications">
+                    Tên Giày: <span class="blue">@Model.TenSanPham</span><br>
+                    Hãng Sản Xuất:
+                    @if (hangSX != null)
+                    {
+                        <span class="blue">@Model.HangSanXuat.TenHangSanXuat</span>
+                    }
+                    <br>
+                    Loại Sản Phẩm:
+                    @if (loaisp != null)
+                    {
+                        <span class="blue">@Model.LoaiSanPham.TenLoaiSP</span>
+                    }
+                    <br />
+
+                    Size: <span class="blue">@Model.Size</span><br>
+                    Màu Sắc: <span class="blue">@Model.MauSac</span><br>
+                    Thời gian bảo hành: <span class="blue">@Model.BaoHanh tháng</span><br>
+                    Thông tin sản phẩm: <span class="blue">@Model.ThongTinSanPham</span><br>
+                </div>
+
+                <div class="prod_price_big">
+                    <p style="font-weight:bold">
+                       Online Giá Quá Rẻ : <span class="price" style="font-weight:bold; font-size:20px;">@string.Format("{0:0#,0}", Model.GiaKhuyenMai) đ</span> <br />
+                        <span class="reduce">@string.Format("{0:0#,0}", Model.Gia) đ </span> 
+                        <span class="product_sale1">-@Model.PhanTramDaGiam%</span>
+                    </p>
+                </div>
+                <div>
+                    <a href="~/ShoppingCart/AddtoCart?id=@Model.IDSanPham" class="prod_compare"> <i class="fa-solid fa-cart-shopping"></i> Thêm </a> <br />
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+}
+@if (ViewBag.SanPhamLienQuan != null && ViewBag.SanPhamLienQuan.Count > 0)
+{
+    <div class="center_title_bar">Các Sản Phẩm Liên Quan</div>
+   
+        foreach (var item in ViewBag.SanPhamLienQuan)
+        {
+            <div class="prod_box">
+                <div class="center_prod_box">
+                    <div class="product_title"><a href="~/SanPham/ChiTietSanPham?id=@item.IDSanPham">@item.TenSanPham</a></div>
+                    <div class="product_img"><a href="~/SanPham/ChiTietSanPham?id=@item.IDSanPham"><img src="~/@item.Anh" alt="" border="0" /></a></div>
+
+                    <div class="prod_price">
+                        <span class="reduce">@string.Format("{0:#,0}", @item.Gia) đ</span>
+                        <span class="price" style="font-weight:bold">@string.Format("{0:#,0}", @item.GiaKhuyenMai) đ</span>
+                    </div>
+                </div>
+                <div class="prod_details_tab">
+                    <a href="~/ShoppingCart/AddtoCart?id=@item.IDSanPham" class="prod_compare"> <i class="fa-solid fa-cart-shopping"></i> Thêm </a>
+                    <a href="~/SanPham/ChiTietSanPham?id=@item.IDSanPham" class="prod_details">Chi Tiết</a>
+                </div>
+            </div>
+        }
+}
+<script>
+    // Sử dụng JavaScript để làm tròn số và loại bỏ các số thập phân
+    document.querySelectorAll('.product_sale1').forEach(function (element) {
+        var percent = parseFloat(element.textContent);
+        if (!isNaN(percent)) {
+            element.textContent = percent.toFixed(0) + '%';
+        }
+    });
+
+</script>
+
+

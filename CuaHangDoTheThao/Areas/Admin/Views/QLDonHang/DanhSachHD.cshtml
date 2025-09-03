@@ -1,0 +1,99 @@
+﻿
+@model IEnumerable<CuaHangDoTheThao.Models.DatHang>
+@using CuaHangDoTheThao.Models
+
+@{
+    ViewBag.Title = "DanhSachHD";
+    Layout = "~/Areas/Admin/Views/Shared/_Layout_admin.cshtml";
+    EASportStoreEntities db = new EASportStoreEntities();
+}
+
+<h2>Danh Sách Đơn Hàng</h2>
+
+<div class="container" style="margin:100px 0px;">
+    <div class="row">
+        <div class="col-md-12">
+
+            <h3>@ViewBag.QLDH</h3>
+
+
+            <table class="styled-table">
+                <thead>
+                    <tr>
+                        <th>
+                           ID Đơn Hàng
+                        </th>
+                        <th>
+                            Tên Đơn Hàng
+                        </th>
+                        <th width="150">
+                           Họ Tên
+                        </th>
+                        <th>
+                            Ngày Đặt
+                        </th>
+                        <th>
+                            Số điện thoại
+                        <th >
+                            Tình trạng
+                        </th>
+                        <th>
+                            Email
+                        </th>
+                        <th width="300">
+                            Địa chỉ nhận hàng
+                        </th>
+
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <td>
+                                @Html.DisplayFor(modelItem => item.IDDatHang)
+                            </td>
+                            <td>
+                                @Html.DisplayFor(modelItem => item.TenDonHang)
+                            </td>
+                            <td>
+                                @Html.DisplayFor(modelItem => item.User.HoTen)
+                            </td>
+                            <td>
+                                @Html.DisplayFor(modelItem => item.Ngaydat)
+                            </td>
+                            <td>
+                                @Html.DisplayFor(modelItem => item.SDT)
+                            </td>
+                            <td>
+                                <p style="color:red">Đã Xác Nhận</p> 
+                            </td>
+                            <td>
+                                @Html.DisplayFor(modelItem => item.EmailOrder)
+                            </td>
+                            <td>
+                                @Html.DisplayFor(modelItem => item.DiaChi)
+                            </td>
+
+                            <td>
+                                <a href="#" class="btn btn-sm btn-primary"><i class="fa-solid fa-pen"></i></a>
+                                <a href="#" onclick="xoaSanPham(@item.IDDatHang)" class="btn btn-sm btn-danger"> <i class="fa-solid fa-trash"></i> </a>
+                                <a href="#" class="btn btn-sm btn-info"><i class="fa-solid fa-circle-info"></i></a>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+@section script{
+    <script>
+        var xoaSanPham = function (id) {
+            if (confirm("Bạn có muốn xóa hay không ?") == true) {
+                location.href = '/Admin/QLDonHang/XoaDH?id=' + id;
+            }
+        }
+    </script>
+}

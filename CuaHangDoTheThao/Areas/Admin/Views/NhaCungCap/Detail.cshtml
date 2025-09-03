@@ -1,0 +1,47 @@
+﻿@model CuaHangDoTheThao.Models.NhaCungCap
+
+@{
+    ViewBag.Title = "Chi tiết nhà cung cấp";
+    Layout = "~/Areas/Admin/Views/Shared/_Layout_admin.cshtml";
+}
+
+<h2>Chi tiết nhà cung cấp</h2>
+
+<div>
+
+    <dl class="dl-horizontal" width="100%" cellspacing="0">
+        <dt style="padding-bottom : 10px;text-align:left">
+            Tên nhà cung cấp:
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.TenNhaCungCap)
+        </dd>
+
+        <dt style="padding-bottom : 10px;text-align:left">
+            Email:
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Email)
+        </dd>
+
+        <dt style="padding-bottom : 10px;text-align:left">
+            Số điện thoại
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.SoDienThoai)
+        </dd>
+
+        <dt style="padding-bottom : 10px;text-align:left">
+            Địa chỉ:
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.DiaChi)
+        </dd>
+
+    </dl>
+</div>
+<button><a href="DanhSach">Quay lại</a></button>

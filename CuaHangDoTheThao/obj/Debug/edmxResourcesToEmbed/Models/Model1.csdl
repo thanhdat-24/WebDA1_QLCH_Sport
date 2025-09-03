@@ -1,0 +1,323 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="EASportStoreModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityContainer Name="EASportStoreEntities" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="BinhLuans" EntityType="EASportStoreModel.BinhLuan" />
+    <EntitySet Name="ChiTietDatHangs" EntityType="EASportStoreModel.ChiTietDatHang" />
+    <EntitySet Name="DatHangs" EntityType="EASportStoreModel.DatHang" />
+    <EntitySet Name="HangSanXuats" EntityType="EASportStoreModel.HangSanXuat" />
+    <EntitySet Name="LoaiSanPhams" EntityType="EASportStoreModel.LoaiSanPham" />
+    <EntitySet Name="LoaiUsers" EntityType="EASportStoreModel.LoaiUser" />
+    <EntitySet Name="NhaCungCaps" EntityType="EASportStoreModel.NhaCungCap" />
+    <EntitySet Name="PhuongThucThanhToans" EntityType="EASportStoreModel.PhuongThucThanhToan" />
+    <EntitySet Name="SanPhams" EntityType="EASportStoreModel.SanPham" />
+    <EntitySet Name="Users" EntityType="EASportStoreModel.User" />
+    <AssociationSet Name="FK_BinhLuan_SanPham" Association="EASportStoreModel.FK_BinhLuan_SanPham">
+      <End Role="SanPham" EntitySet="SanPhams" />
+      <End Role="BinhLuan" EntitySet="BinhLuans" />
+    </AssociationSet>
+    <AssociationSet Name="FK_BinhLuan_Users" Association="EASportStoreModel.FK_BinhLuan_Users">
+      <End Role="User" EntitySet="Users" />
+      <End Role="BinhLuan" EntitySet="BinhLuans" />
+    </AssociationSet>
+    <AssociationSet Name="FK_ChiTietDatHang_DatHang1" Association="EASportStoreModel.FK_ChiTietDatHang_DatHang1">
+      <End Role="DatHang" EntitySet="DatHangs" />
+      <End Role="ChiTietDatHang" EntitySet="ChiTietDatHangs" />
+    </AssociationSet>
+    <AssociationSet Name="FK_ChiTietDatHang_PhuongThucThanhToan" Association="EASportStoreModel.FK_ChiTietDatHang_PhuongThucThanhToan">
+      <End Role="PhuongThucThanhToan" EntitySet="PhuongThucThanhToans" />
+      <End Role="ChiTietDatHang" EntitySet="ChiTietDatHangs" />
+    </AssociationSet>
+    <AssociationSet Name="FK_ChiTietDatHang_SanPham1" Association="EASportStoreModel.FK_ChiTietDatHang_SanPham1">
+      <End Role="SanPham" EntitySet="SanPhams" />
+      <End Role="ChiTietDatHang" EntitySet="ChiTietDatHangs" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DatHang_Users1" Association="EASportStoreModel.FK_DatHang_Users1">
+      <End Role="User" EntitySet="Users" />
+      <End Role="DatHang" EntitySet="DatHangs" />
+    </AssociationSet>
+    <AssociationSet Name="FK_SanPham_HangSanXuat1" Association="EASportStoreModel.FK_SanPham_HangSanXuat1">
+      <End Role="HangSanXuat" EntitySet="HangSanXuats" />
+      <End Role="SanPham" EntitySet="SanPhams" />
+    </AssociationSet>
+    <AssociationSet Name="FK_SanPham_LoaiSanPham1" Association="EASportStoreModel.FK_SanPham_LoaiSanPham1">
+      <End Role="LoaiSanPham" EntitySet="LoaiSanPhams" />
+      <End Role="SanPham" EntitySet="SanPhams" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Users_LoaiUsers" Association="EASportStoreModel.FK_Users_LoaiUsers">
+      <End Role="LoaiUser" EntitySet="LoaiUsers" />
+      <End Role="User" EntitySet="Users" />
+    </AssociationSet>
+    <AssociationSet Name="FK_SanPham_NhaCungCap" Association="EASportStoreModel.FK_SanPham_NhaCungCap">
+      <End Role="NhaCungCap" EntitySet="NhaCungCaps" />
+      <End Role="SanPham" EntitySet="SanPhams" />
+    </AssociationSet>
+  </EntityContainer>
+  <EntityType Name="BinhLuan">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="iduser" Type="Int32" Nullable="false" />
+    <Property Name="idSanPham" Type="Int32" Nullable="false" />
+    <Property Name="NDBinhLuan" Type="String" Nullable="false" MaxLength="200" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="SanPham" Relationship="EASportStoreModel.FK_BinhLuan_SanPham" FromRole="BinhLuan" ToRole="SanPham" />
+    <NavigationProperty Name="User" Relationship="EASportStoreModel.FK_BinhLuan_Users" FromRole="BinhLuan" ToRole="User" />
+  </EntityType>
+  <EntityType Name="ChiTietDatHang">
+    <Key>
+      <PropertyRef Name="IDChiTietDatHang" />
+    </Key>
+    <Property Name="IDChiTietDatHang" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="idDatHang" Type="Int32" Nullable="false" />
+    <Property Name="idSanPham" Type="Int32" Nullable="false" />
+    <Property Name="GiaBan" Type="Decimal" Nullable="false" Precision="19" Scale="4" />
+    <Property Name="SoLuong" Type="Int32" Nullable="false" />
+    <Property Name="IdPhuongThucThanhToan" Type="Int32" />
+    <NavigationProperty Name="DatHang" Relationship="EASportStoreModel.FK_ChiTietDatHang_DatHang1" FromRole="ChiTietDatHang" ToRole="DatHang" />
+    <NavigationProperty Name="PhuongThucThanhToan" Relationship="EASportStoreModel.FK_ChiTietDatHang_PhuongThucThanhToan" FromRole="ChiTietDatHang" ToRole="PhuongThucThanhToan" />
+    <NavigationProperty Name="SanPham" Relationship="EASportStoreModel.FK_ChiTietDatHang_SanPham1" FromRole="ChiTietDatHang" ToRole="SanPham" />
+  </EntityType>
+  <EntityType Name="DatHang">
+    <Key>
+      <PropertyRef Name="IDDatHang" />
+    </Key>
+    <Property Name="IDDatHang" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="TenDonHang" Type="String" Nullable="false" MaxLength="200" FixedLength="false" Unicode="true" />
+    <Property Name="idUser" Type="Int32" />
+    <Property Name="Ngaydat" Type="DateTime" Nullable="false" Precision="0" />
+    <Property Name="SDT" Type="String" Nullable="false" MaxLength="10" FixedLength="false" Unicode="false" />
+    <Property Name="TinhTrangDon" Type="Int32" />
+    <Property Name="EmailOrder" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+    <Property Name="DiaChi" Type="String" Nullable="false" MaxLength="200" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="ChiTietDatHangs" Relationship="EASportStoreModel.FK_ChiTietDatHang_DatHang1" FromRole="DatHang" ToRole="ChiTietDatHang" />
+    <NavigationProperty Name="User" Relationship="EASportStoreModel.FK_DatHang_Users1" FromRole="DatHang" ToRole="User" />
+  </EntityType>
+  <EntityType Name="HangSanXuat">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="TenHangSanXuat" Type="String" Nullable="false" MaxLength="250" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="SanPhams" Relationship="EASportStoreModel.FK_SanPham_HangSanXuat1" FromRole="HangSanXuat" ToRole="SanPham" />
+  </EntityType>
+  <EntityType Name="LoaiSanPham">
+    <Key>
+      <PropertyRef Name="IDLoaiSP" />
+    </Key>
+    <Property Name="IDLoaiSP" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="TenLoaiSP" Type="String" Nullable="false" MaxLength="200" FixedLength="false" Unicode="true" />
+    <Property Name="TrangThai" Type="Boolean" Nullable="false" />
+    <NavigationProperty Name="SanPhams" Relationship="EASportStoreModel.FK_SanPham_LoaiSanPham1" FromRole="LoaiSanPham" ToRole="SanPham" />
+  </EntityType>
+  <EntityType Name="LoaiUser">
+    <Key>
+      <PropertyRef Name="IDLoaiUser" />
+    </Key>
+    <Property Name="IDLoaiUser" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="TenLoai" Type="String" Nullable="false" MaxLength="200" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="Users" Relationship="EASportStoreModel.FK_Users_LoaiUsers" FromRole="LoaiUser" ToRole="User" />
+  </EntityType>
+  <EntityType Name="NhaCungCap">
+    <Key>
+      <PropertyRef Name="IDNCC" />
+    </Key>
+    <Property Name="IDNCC" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="TenNhaCungCap" Type="String" Nullable="false" MaxLength="200" FixedLength="false" Unicode="true" />
+    <Property Name="Email" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="SoDienThoai" Type="String" MaxLength="15" FixedLength="false" Unicode="true" />
+    <Property Name="DiaChi" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="SanPhams" Relationship="EASportStoreModel.FK_SanPham_NhaCungCap" FromRole="NhaCungCap" ToRole="SanPham" />
+  </EntityType>
+  <EntityType Name="PhuongThucThanhToan">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Anh" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+    <Property Name="TenPhuongThuc" Type="String" Nullable="false" MaxLength="200" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="ChiTietDatHangs" Relationship="EASportStoreModel.FK_ChiTietDatHang_PhuongThucThanhToan" FromRole="PhuongThucThanhToan" ToRole="ChiTietDatHang" />
+  </EntityType>
+  <EntityType Name="SanPham">
+    <Key>
+      <PropertyRef Name="IDSanPham" />
+    </Key>
+    <Property Name="IDSanPham" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="TenSanPham" Type="String" Nullable="false" MaxLength="200" FixedLength="false" Unicode="true" />
+    <Property Name="TrangThai" Type="Boolean" />
+    <Property Name="Anh" Type="String" Nullable="false" MaxLength="200" FixedLength="false" Unicode="true" />
+    <Property Name="Anhlink" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+    <Property Name="GiaVon" Type="Decimal" Precision="19" Scale="4" />
+    <Property Name="Gia" Type="Decimal" Nullable="false" Precision="19" Scale="4" />
+    <Property Name="GiaKhuyenMai" Type="Decimal" Nullable="false" Precision="19" Scale="4" />
+    <Property Name="Size" Type="Int32" />
+    <Property Name="MauSac" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="SoLuong" Type="Int32" Nullable="false" />
+    <Property Name="BaoHanh" Type="Int32" Nullable="false" />
+    <Property Name="ThongTinSanPham" Type="String" MaxLength="500" FixedLength="false" Unicode="true" />
+    <Property Name="idHangSanXuat" Type="Int32" Nullable="false" />
+    <Property Name="idNCC" Type="Int32" Nullable="false" />
+    <Property Name="idLoaiSP" Type="Int32" Nullable="false" />
+    <Property Name="PhanTramDaGiam" Type="Decimal" Precision="19" Scale="4" annotation:StoreGeneratedPattern="Computed" />
+    <NavigationProperty Name="BinhLuans" Relationship="EASportStoreModel.FK_BinhLuan_SanPham" FromRole="SanPham" ToRole="BinhLuan" />
+    <NavigationProperty Name="ChiTietDatHangs" Relationship="EASportStoreModel.FK_ChiTietDatHang_SanPham1" FromRole="SanPham" ToRole="ChiTietDatHang" />
+    <NavigationProperty Name="HangSanXuat" Relationship="EASportStoreModel.FK_SanPham_HangSanXuat1" FromRole="SanPham" ToRole="HangSanXuat" />
+    <NavigationProperty Name="LoaiSanPham" Relationship="EASportStoreModel.FK_SanPham_LoaiSanPham1" FromRole="SanPham" ToRole="LoaiSanPham" />
+    <NavigationProperty Name="NhaCungCap" Relationship="EASportStoreModel.FK_SanPham_NhaCungCap" FromRole="SanPham" ToRole="NhaCungCap" />
+  </EntityType>
+  <EntityType Name="User">
+    <Key>
+      <PropertyRef Name="ID_US" />
+    </Key>
+    <Property Name="ID_US" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="TenTaiKhoan" Type="String" Nullable="false" MaxLength="200" FixedLength="false" Unicode="true" />
+    <Property Name="MatKhau" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="HoTen" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+    <Property Name="Email" Type="String" Nullable="false" MaxLength="200" FixedLength="false" Unicode="true" />
+    <Property Name="SoDienThoai" Type="String" Nullable="false" MaxLength="10" FixedLength="false" Unicode="false" />
+    <Property Name="DiaChi" Type="String" Nullable="false" MaxLength="200" FixedLength="false" Unicode="true" />
+    <Property Name="Anh" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+    <Property Name="idLoaiUsers" Type="Int32" />
+    <Property Name="TrangThai" Type="Boolean" />
+    <NavigationProperty Name="BinhLuans" Relationship="EASportStoreModel.FK_BinhLuan_Users" FromRole="User" ToRole="BinhLuan" />
+    <NavigationProperty Name="DatHangs" Relationship="EASportStoreModel.FK_DatHang_Users1" FromRole="User" ToRole="DatHang" />
+    <NavigationProperty Name="LoaiUser" Relationship="EASportStoreModel.FK_Users_LoaiUsers" FromRole="User" ToRole="LoaiUser" />
+  </EntityType>
+  <Association Name="FK_BinhLuan_SanPham">
+    <End Type="EASportStoreModel.SanPham" Role="SanPham" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Type="EASportStoreModel.BinhLuan" Role="BinhLuan" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="SanPham">
+        <PropertyRef Name="IDSanPham" />
+      </Principal>
+      <Dependent Role="BinhLuan">
+        <PropertyRef Name="idSanPham" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_BinhLuan_Users">
+    <End Type="EASportStoreModel.User" Role="User" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Type="EASportStoreModel.BinhLuan" Role="BinhLuan" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="User">
+        <PropertyRef Name="ID_US" />
+      </Principal>
+      <Dependent Role="BinhLuan">
+        <PropertyRef Name="iduser" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_ChiTietDatHang_DatHang1">
+    <End Type="EASportStoreModel.DatHang" Role="DatHang" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Type="EASportStoreModel.ChiTietDatHang" Role="ChiTietDatHang" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DatHang">
+        <PropertyRef Name="IDDatHang" />
+      </Principal>
+      <Dependent Role="ChiTietDatHang">
+        <PropertyRef Name="idDatHang" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_ChiTietDatHang_PhuongThucThanhToan">
+    <End Type="EASportStoreModel.PhuongThucThanhToan" Role="PhuongThucThanhToan" Multiplicity="0..1" />
+    <End Type="EASportStoreModel.ChiTietDatHang" Role="ChiTietDatHang" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="PhuongThucThanhToan">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="ChiTietDatHang">
+        <PropertyRef Name="IdPhuongThucThanhToan" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_ChiTietDatHang_SanPham1">
+    <End Type="EASportStoreModel.SanPham" Role="SanPham" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Type="EASportStoreModel.ChiTietDatHang" Role="ChiTietDatHang" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="SanPham">
+        <PropertyRef Name="IDSanPham" />
+      </Principal>
+      <Dependent Role="ChiTietDatHang">
+        <PropertyRef Name="idSanPham" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DatHang_Users1">
+    <End Type="EASportStoreModel.User" Role="User" Multiplicity="0..1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Type="EASportStoreModel.DatHang" Role="DatHang" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="User">
+        <PropertyRef Name="ID_US" />
+      </Principal>
+      <Dependent Role="DatHang">
+        <PropertyRef Name="idUser" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_SanPham_HangSanXuat1">
+    <End Type="EASportStoreModel.HangSanXuat" Role="HangSanXuat" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Type="EASportStoreModel.SanPham" Role="SanPham" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="HangSanXuat">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="SanPham">
+        <PropertyRef Name="idHangSanXuat" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_SanPham_LoaiSanPham1">
+    <End Type="EASportStoreModel.LoaiSanPham" Role="LoaiSanPham" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Type="EASportStoreModel.SanPham" Role="SanPham" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="LoaiSanPham">
+        <PropertyRef Name="IDLoaiSP" />
+      </Principal>
+      <Dependent Role="SanPham">
+        <PropertyRef Name="idLoaiSP" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Users_LoaiUsers">
+    <End Type="EASportStoreModel.LoaiUser" Role="LoaiUser" Multiplicity="0..1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Type="EASportStoreModel.User" Role="User" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="LoaiUser">
+        <PropertyRef Name="IDLoaiUser" />
+      </Principal>
+      <Dependent Role="User">
+        <PropertyRef Name="idLoaiUsers" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_SanPham_NhaCungCap">
+    <End Type="EASportStoreModel.NhaCungCap" Role="NhaCungCap" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Type="EASportStoreModel.SanPham" Role="SanPham" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="NhaCungCap">
+        <PropertyRef Name="IDNCC" />
+      </Principal>
+      <Dependent Role="SanPham">
+        <PropertyRef Name="idNCC" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+</Schema>

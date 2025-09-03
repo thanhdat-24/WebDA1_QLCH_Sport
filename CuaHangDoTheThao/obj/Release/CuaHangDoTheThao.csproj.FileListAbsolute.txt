@@ -1,0 +1,2 @@
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\obj\Release\CuaHangDoTheThao.csproj.AssemblyReference.cache
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\obj\Release\CuaHangDoTheThao.csproj.CoreCompileInputs.cache

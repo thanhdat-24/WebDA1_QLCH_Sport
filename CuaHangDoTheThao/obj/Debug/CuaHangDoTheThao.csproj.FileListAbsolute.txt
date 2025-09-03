@@ -1,0 +1,468 @@
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\CuaHangDoTheThao.dll.config
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\CuaHangDoTheThao.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\CuaHangDoTheThao.pdb
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\csc.exe
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\csc.exe.config
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\csc.rsp
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\csi.exe
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\csi.exe.config
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\csi.rsp
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.Managed.Core.targets
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.AppContext.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Collections.Immutable.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Console.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Globalization.Calendars.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.IO.Compression.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.IO.FileSystem.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Net.Http.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Net.Sockets.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Reflection.Metadata.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.ValueTuple.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Xml.XmlDocument.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Xml.XPath.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\vbc.exe
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\vbc.exe.config
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\vbc.rsp
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\VBCSCompiler.exe
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\VBCSCompiler.exe.config
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\EntityFramework.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\EntityFramework.SqlServer.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\Microsoft.Web.Infrastructure.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Helpers.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Mvc.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Razor.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Webpages.Deployment.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Webpages.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Webpages.Razor.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\EntityFramework.xml
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\EntityFramework.SqlServer.xml
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Razor.xml
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Webpages.xml
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Webpages.Deployment.xml
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Webpages.Razor.xml
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Helpers.xml
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Mvc.xml
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\obj\Debug\CuaHangDoTheThao.csproj.CoreCompileInputs.cache
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\obj\Debug\CuaHangDoTheThao.csproj.CopyComplete
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\obj\Debug\CuaHangDoTheThao.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\obj\Debug\CuaHangDoTheThao.pdb
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\PagedList.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\PagedList.Mvc.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\PagedList.xml
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\bin\PagedList.Mvc.xml
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\obj\Debug\CuaHangDoTheThao.csproj.AssemblyReference.cache
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\CuaHangDoTheThao.dll.config
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\CuaHangDoTheThao.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\CuaHangDoTheThao.pdb
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\csc.exe
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\csc.exe.config
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\csc.rsp
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\csi.exe
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\csi.exe.config
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\csi.rsp
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.CodeAnalysis.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.CSharp.Core.targets
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.Managed.Core.targets
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.VisualBasic.Core.targets
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.Win32.Primitives.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.AppContext.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Collections.Immutable.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Console.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Diagnostics.StackTrace.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Globalization.Calendars.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.IO.Compression.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.IO.Compression.ZipFile.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.IO.FileSystem.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.IO.FileSystem.Primitives.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Net.Http.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Net.Sockets.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Reflection.Metadata.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Security.Cryptography.Encoding.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Security.Cryptography.Primitives.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Text.Encoding.CodePages.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Threading.Tasks.Extensions.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.ValueTuple.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Xml.ReaderWriter.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Xml.XmlDocument.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Xml.XPath.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Xml.XPath.XDocument.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\vbc.exe
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\vbc.exe.config
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\vbc.rsp
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\VBCSCompiler.exe
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\VBCSCompiler.exe.config
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\EntityFramework.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\EntityFramework.SqlServer.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\Microsoft.Web.Infrastructure.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\PagedList.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\PagedList.Mvc.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Helpers.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Mvc.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Razor.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Webpages.Deployment.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Webpages.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Webpages.Razor.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\EntityFramework.xml
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\EntityFramework.SqlServer.xml
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\PagedList.xml
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\PagedList.Mvc.xml
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Razor.xml
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Webpages.xml
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Webpages.Deployment.xml
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Webpages.Razor.xml
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Helpers.xml
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Mvc.xml
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\obj\Debug\CuaHangDoTheThao.csproj.AssemblyReference.cache
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\obj\Debug\CuaHangDoTheThao.csproj.CoreCompileInputs.cache
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\obj\Debug\CuaHangD.4EECD45F.Up2Date
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\obj\Debug\CuaHangDoTheThao.dll
+E:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\obj\Debug\CuaHangDoTheThao.pdb
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\CuaHangDoTheThao.dll.config
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\CuaHangDoTheThao.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\CuaHangDoTheThao.pdb
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\csc.exe
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\csc.exe.config
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\csc.rsp
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\csi.exe
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\csi.exe.config
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\csi.rsp
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.CodeAnalysis.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.CSharp.Core.targets
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.Managed.Core.targets
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.VisualBasic.Core.targets
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.Win32.Primitives.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.AppContext.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Collections.Immutable.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Console.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Diagnostics.StackTrace.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Globalization.Calendars.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.IO.Compression.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.IO.Compression.ZipFile.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.IO.FileSystem.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.IO.FileSystem.Primitives.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Net.Http.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Net.Sockets.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Reflection.Metadata.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Security.Cryptography.Encoding.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Security.Cryptography.Primitives.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Text.Encoding.CodePages.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Threading.Tasks.Extensions.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.ValueTuple.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Xml.ReaderWriter.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Xml.XmlDocument.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Xml.XPath.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Xml.XPath.XDocument.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\vbc.exe
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\vbc.exe.config
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\vbc.rsp
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\VBCSCompiler.exe
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\VBCSCompiler.exe.config
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\EntityFramework.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\EntityFramework.SqlServer.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\Microsoft.Web.Infrastructure.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\PagedList.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\PagedList.Mvc.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Helpers.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Mvc.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Razor.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Webpages.Deployment.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Webpages.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Webpages.Razor.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\EntityFramework.xml
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\EntityFramework.SqlServer.xml
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\PagedList.xml
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\PagedList.Mvc.xml
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Razor.xml
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Webpages.xml
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Webpages.Deployment.xml
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Webpages.Razor.xml
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Helpers.xml
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Mvc.xml
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\obj\Debug\CuaHangDoTheThao.csproj.AssemblyReference.cache
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\obj\Debug\CuaHangDoTheThao.csproj.CoreCompileInputs.cache
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\obj\Debug\CuaHangDoTheThao.csproj.CopyComplete
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\obj\Debug\CuaHangDoTheThao.dll
+G:\CuaHangDoTheThao (5)\CuaHangDoTheThao\CuaHangDoTheThao\obj\Debug\CuaHangDoTheThao.pdb
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\CuaHangDoTheThao.dll.config
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\CuaHangDoTheThao.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\CuaHangDoTheThao.pdb
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\csc.exe
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\csc.exe.config
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\csc.rsp
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\csi.exe
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\csi.exe.config
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\csi.rsp
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.CodeAnalysis.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.CSharp.Core.targets
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.Managed.Core.targets
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.VisualBasic.Core.targets
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.Win32.Primitives.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.AppContext.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Collections.Immutable.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Console.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Diagnostics.StackTrace.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Globalization.Calendars.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.IO.Compression.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.IO.Compression.ZipFile.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.IO.FileSystem.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.IO.FileSystem.Primitives.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Net.Http.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Net.Sockets.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Reflection.Metadata.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Security.Cryptography.Encoding.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Security.Cryptography.Primitives.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Text.Encoding.CodePages.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Threading.Tasks.Extensions.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.ValueTuple.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Xml.ReaderWriter.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Xml.XmlDocument.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Xml.XPath.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Xml.XPath.XDocument.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\vbc.exe
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\vbc.exe.config
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\vbc.rsp
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\VBCSCompiler.exe
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\VBCSCompiler.exe.config
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\EntityFramework.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\EntityFramework.SqlServer.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\Microsoft.Web.Infrastructure.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\PagedList.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\PagedList.Mvc.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Helpers.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Mvc.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Razor.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Webpages.Deployment.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Webpages.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Webpages.Razor.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\EntityFramework.xml
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\EntityFramework.SqlServer.xml
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\PagedList.xml
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\PagedList.Mvc.xml
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Razor.xml
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Webpages.xml
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Webpages.Deployment.xml
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Webpages.Razor.xml
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Helpers.xml
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Mvc.xml
+G:\CuaHangDoTheThao\CuaHangDoTheThao\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+G:\CuaHangDoTheThao\CuaHangDoTheThao\obj\Debug\CuaHangDoTheThao.csproj.AssemblyReference.cache
+G:\CuaHangDoTheThao\CuaHangDoTheThao\obj\Debug\CuaHangDoTheThao.csproj.CoreCompileInputs.cache
+G:\CuaHangDoTheThao\CuaHangDoTheThao\obj\Debug\CuaHangDoTheThao.csproj.CopyComplete
+G:\CuaHangDoTheThao\CuaHangDoTheThao\obj\Debug\CuaHangDoTheThao.dll
+G:\CuaHangDoTheThao\CuaHangDoTheThao\obj\Debug\CuaHangDoTheThao.pdb
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\CuaHangDoTheThao.dll.config
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\CuaHangDoTheThao.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\CuaHangDoTheThao.pdb
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\csc.exe
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\csc.exe.config
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\csc.rsp
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\csi.exe
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\csi.exe.config
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\csi.rsp
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.Managed.Core.targets
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.AppContext.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Collections.Immutable.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Console.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Globalization.Calendars.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.IO.Compression.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.IO.FileSystem.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Net.Http.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Net.Sockets.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Reflection.Metadata.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.ValueTuple.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Xml.XmlDocument.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Xml.XPath.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\vbc.exe
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\vbc.exe.config
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\vbc.rsp
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\VBCSCompiler.exe
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\VBCSCompiler.exe.config
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\EntityFramework.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\EntityFramework.SqlServer.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\Microsoft.Web.Infrastructure.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\PagedList.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\PagedList.Mvc.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Helpers.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Mvc.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Razor.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Webpages.Deployment.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Webpages.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Webpages.Razor.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\EntityFramework.xml
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\EntityFramework.SqlServer.xml
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\PagedList.xml
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\PagedList.Mvc.xml
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Razor.xml
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Webpages.xml
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Webpages.Deployment.xml
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Webpages.Razor.xml
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Helpers.xml
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Mvc.xml
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\obj\Debug\CuaHangDoTheThao.csproj.AssemblyReference.cache
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\obj\Debug\CuaHangDoTheThao.csproj.CoreCompileInputs.cache
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\obj\Debug\CuaHangDoTheThao.csproj.CopyComplete
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\obj\Debug\CuaHangDoTheThao.dll
+D:\TDuser\Wed\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\obj\Debug\CuaHangDoTheThao.pdb
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\CuaHangDoTheThao.dll.config
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\CuaHangDoTheThao.dll
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\CuaHangDoTheThao.pdb
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\csc.exe
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\csc.exe.config
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\csc.rsp
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\csi.exe
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\csi.exe.config
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\csi.rsp
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.Managed.Core.targets
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.AppContext.dll
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Collections.Immutable.dll
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Console.dll
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Globalization.Calendars.dll
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.IO.Compression.dll
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.IO.FileSystem.dll
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Net.Http.dll
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Net.Sockets.dll
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Reflection.Metadata.dll
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.ValueTuple.dll
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Xml.XmlDocument.dll
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Xml.XPath.dll
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\vbc.exe
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\vbc.exe.config
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\vbc.rsp
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\VBCSCompiler.exe
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\roslyn\VBCSCompiler.exe.config
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\EntityFramework.xml
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\EntityFramework.SqlServer.xml
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\PagedList.xml
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\PagedList.Mvc.xml
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Razor.xml
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Webpages.xml
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Webpages.Deployment.xml
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Webpages.Razor.xml
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Helpers.xml
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\System.Web.Mvc.xml
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\obj\Debug\CuaHangDoTheThao.csproj.AssemblyReference.cache
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\obj\Debug\CuaHangDoTheThao.csproj.CoreCompileInputs.cache
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\obj\Debug\CuaHangDoTheThao.csproj.CopyComplete
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\obj\Debug\CuaHangDoTheThao.dll
+D:\TDuser\Wed\CuThanhDat_TranVuCuong_DH21TIN06_DoAn1\CuaHangDoTheThao\CuaHangDoTheThao\CuaHangDoTheThao\obj\Debug\CuaHangDoTheThao.pdb

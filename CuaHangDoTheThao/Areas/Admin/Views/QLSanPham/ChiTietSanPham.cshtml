@@ -1,0 +1,137 @@
+﻿@model CuaHangDoTheThao.Models.SanPham
+
+@{
+    ViewBag.Title = "ChiTietSanPham";
+    Layout = "~/Areas/Admin/Views/Shared/_Layout_admin.cshtml";
+}
+
+<h2>ChiTietSanPham</h2>
+<div>
+    <h4>Chi tiết Sản Phẩm</h4>
+    <hr />
+    <dl class="dl-horizontal" width="100%" cellspacing="0">
+        <dt style="padding-bottom : 10px;text-align:left">
+            Tên sản phẩm:
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.TenSanPham)
+        </dd>
+
+        <dt style="padding-bottom : 10px;text-align:left">
+            Trạng thái:
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.TrangThai)
+        </dd>
+
+        <dt style="padding-bottom : 10px;text-align:left">
+            Hình ảnh:
+        </dt>
+
+        <dd>
+            <img src="~/@Html.DisplayFor(model => model.Anh)" style="width:100px;height:100px" />
+        </dd>
+
+        @*<dt style="padding-bottom : 10px;text-align:left">
+            @Html.DisplayNameFor(model => model.ListAnh)
+        </dt>*@
+
+        @*<dd>
+            @Html.DisplayFor(model => model.ListAnh)
+        </dd>*@
+
+        <dt style="padding-bottom : 10px;text-align:left">
+            Giá Nhập:
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.GiaVon)
+        </dd>
+
+        <dt style="padding-bottom : 10px;text-align:left">
+            Giá:
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Gia)
+        </dd>
+
+        <dt style="padding-bottom : 10px;text-align:left">
+            Giá khuyến mãi:
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.GiaKhuyenMai)
+        </dd>
+
+        <dt style="padding-bottom : 10px;text-align:left">
+            Size:
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Size)
+        </dd>
+
+        <dt style="padding-bottom : 10px;text-align:left">
+            Màu sắc:
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.MauSac)
+        </dd>
+
+        <dt style="padding-bottom : 10px;text-align:left">
+            Số lượng:
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.SoLuong)
+        </dd>
+
+        <dt style="padding-bottom : 10px;text-align:left">
+            Bảo hành:
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.BaoHanh)
+        </dd>
+
+        <dt style="padding-bottom : 10px;text-align:left">
+            Chi tiết sản phẩm:
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.ThongTinSanPham)
+        </dd>
+
+        <dt style="padding-bottom : 10px;text-align:left">
+            Tên hãng sản xuất
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.hang.TenHangSanXuat)
+        </dd>
+
+        <dt style="padding-bottom : 10px;text-align:left">
+            Tên loại sản phẩm:
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.LoaiSanPham.TenLoaiSP)
+        </dd>
+
+        <dt style="padding-bottom : 10px;text-align:left">
+            Tên nhà cung cấp
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.NhaCungCap.TenNhaCungCap)
+        </dd>
+
+    </dl>
+</div>
+<button>
+    <a href="DSSanPham">Quay lại</a>
+</button>

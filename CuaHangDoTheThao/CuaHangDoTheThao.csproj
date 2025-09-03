@@ -1,0 +1,649 @@
+﻿<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props" Condition="Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{30CBD951-A7CA-4A93-BCC3-4377A0780D9E}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>CuaHangDoTheThao</RootNamespace>
+    <AssemblyName>CuaHangDoTheThao</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort>44383</IISExpressSSLPort>
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.1.3\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.1.3\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="PagedList, Version=1.17.0.0, Culture=neutral, PublicKeyToken=abbb863e9397c5e1, processorArchitecture=MSIL">
+      <HintPath>..\packages\PagedList.1.17.0.0\lib\net40\PagedList.dll</HintPath>
+    </Reference>
+    <Reference Include="PagedList.Mvc, Version=4.5.0.0, Culture=neutral, PublicKeyToken=abbb863e9397c5e1, processorArchitecture=MSIL">
+      <HintPath>..\packages\PagedList.Mvc.4.5.0.0\lib\net40\PagedList.Mvc.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="System.Web.Razor">
+      <HintPath>..\packages\Microsoft.AspNet.Razor.3.2.7\lib\net45\System.Web.Razor.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Webpages">
+      <HintPath>..\packages\Microsoft.AspNet.Webpages.3.2.7\lib\net45\System.Web.Webpages.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Webpages.Deployment">
+      <HintPath>..\packages\Microsoft.AspNet.Webpages.3.2.7\lib\net45\System.Web.Webpages.Deployment.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Webpages.Razor">
+      <HintPath>..\packages\Microsoft.AspNet.Webpages.3.2.7\lib\net45\System.Web.Webpages.Razor.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Helpers">
+      <HintPath>..\packages\Microsoft.AspNet.Webpages.3.2.7\lib\net45\System.Web.Helpers.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Web.Infrastructure">
+      <HintPath>..\packages\Microsoft.Web.Infrastructure.1.0.0.0\lib\net40\Microsoft.Web.Infrastructure.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Mvc">
+      <HintPath>..\packages\Microsoft.AspNet.Mvc.5.2.7\lib\net45\System.Web.Mvc.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform">
+      <HintPath>..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Anh TheThao\Adidas\adidas-icon.jpg" />
+    <Content Include="Anh TheThao\Adidas\Do da Bong_A\ARGENTINA Home-W.JPG" />
+    <Content Include="Anh TheThao\Adidas\Do da Bong_A\ARSENAL 24 THIRD JERSEY.jpg" />
+    <Content Include="Anh TheThao\Adidas\Do da Bong_A\ARSENAL TIRO 23-B TRAINING JERSEY.jpg" />
+    <Content Include="Anh TheThao\Adidas\Do da Bong_A\GERMAN TEAM HOME JERSEY 22-w.jpg" />
+    <Content Include="Anh TheThao\Adidas\Do da Bong_A\GERMAN TEAM HOME SHORTS-W.JPG" />
+    <Content Include="Anh TheThao\Adidas\Do da Bong_A\Germany Home 24.JPG" />
+    <Content Include="Anh TheThao\Adidas\Do da Bong_A\ITALY-B TEAM HOME JERSEY-B.JPG" />
+    <Content Include="Anh TheThao\Adidas\Do da Bong_A\ITALY-W TEAM HOME SHORTS.JPG" />
+    <Content Include="Anh TheThao\Adidas\Do da Bong_A\JUVENTUS 23 HOME JERSEY-W.jpg" />
+    <Content Include="Anh TheThao\Adidas\Do da Bong_A\MANCHESTER UNITED 23.jpg" />
+    <Content Include="Anh TheThao\Adidas\Do da Bong_A\MANCHESTER UNITED Client.jpg" />
+    <Content Include="Anh TheThao\Adidas\Do da Bong_A\REAL MADRID HOME JERSEY 23-w.jpg" />
+    <Content Include="Anh TheThao\Adidas\Do da Bong_A\SPAIN TEAM 24 AWAY JERSEY.jpg" />
+    <Content Include="Anh TheThao\Adidas\Do da Bong_A\SPANISH TEAM HOME JERSEY-R.JPG" />
+    <Content Include="Anh TheThao\Adidas\Do Sport_A\AO TAP TIRO 24-B.jpg" />
+    <Content Include="Anh TheThao\Adidas\Do Sport_A\AO TAP TIRO 24.jpg" />
+    <Content Include="Anh TheThao\Adidas\Do Sport_A\HIIT DESIGNED FOR TRAINING-Black.jpg" />
+    <Content Include="Anh TheThao\Adidas\Do Sport_A\HIIT DESIGNED FOR TRAINING-w.jpg" />
+    <Content Include="Anh TheThao\Adidas\Do Sport_A\HIIT DESIGNED FOR TRAINING.jpg" />
+    <Content Include="Anh TheThao\Adidas\Do Sport_A\LOGO FEELREADY TRAIN ESSENTIALS.jpg" />
+    <Content Include="Anh TheThao\Adidas\Do Sport_A\LOGO TRAIN ESSENTIALS-B.jpg" />
+    <Content Include="Anh TheThao\Adidas\Do Sport_A\LONG SLEEVE POLO SHIRT-B.jpg" />
+    <Content Include="Anh TheThao\Adidas\Do Sport_A\LONG SLEEVE POLO SHIRT-W.jpg" />
+    <Content Include="Anh TheThao\Adidas\Do Sport_A\SPORT STRP POLO.jpg" />
+    <Content Include="Anh TheThao\Adidas\Do Sport_A\TOP POWER WORKOUT-W.jpg" />
+    <Content Include="Anh TheThao\Adidas\jordan_logo.jpg" />
+    <Content Include="Anh TheThao\Adidas\logo.jpg" />
+    <Content Include="Anh TheThao\Adidas\logo_preview_rev_2.jpg" />
+    <Content Include="Anh TheThao\Adidas\Running shoes_A\ADIZERO_SL.jpg" />
+    <Content Include="Anh TheThao\Adidas\Running shoes_A\GIAY_ADIZERO_ADIOS_PRO_3_M.jpg" />
+    <Content Include="Anh TheThao\Adidas\Running shoes_A\GIAY_ADIZERO_ADIOS_PRO_3_M_Be_IG6442_HM1 %281%29.jpg" />
+    <Content Include="Anh TheThao\Adidas\Running shoes_A\Giay_Adizero_Adios_Pro_3_W.jpg" />
+    <Content Include="Anh TheThao\Adidas\Running shoes_A\Giay_Adizero_Boston_12.jpg" />
+    <Content Include="Anh TheThao\Adidas\Running shoes_A\Giay_Adizero_Boston_12_Bev.jpg" />
+    <Content Include="Anh TheThao\Adidas\Running shoes_A\Giay_Adizero_Prime_X_2.0_STRUNG.jpg" />
+    <Content Include="Anh TheThao\Adidas\Running shoes_A\Giay_Tennis_adizero_Cybersonic.jpg" />
+    <Content Include="Anh TheThao\Adidas\Running shoes_A\Giay_Tennis_Adizero_Ubersonic_4.1.jpg" />
+    <Content Include="Anh TheThao\Adidas\Soccer shoes_A\COPA\FIRM GROUND COPA PURE II ELITE-RED.JPG" />
+    <Content Include="Anh TheThao\Adidas\Soccer shoes_A\COPA\FIRM GROUND COPA PURE II ELITE-W.JPG" />
+    <Content Include="Anh TheThao\Adidas\Soccer shoes_A\COPA\FIRM GROUND COPA PURE-B.JPG" />
+    <Content Include="Anh TheThao\Adidas\Soccer shoes_A\COPA\FIRM GROUND COPA PURE-W.JPG" />
+    <Content Include="Anh TheThao\Adidas\Soccer shoes_A\COPA\TURF COPA PURE II LEAGUE-RED.JPG" />
+    <Content Include="Anh TheThao\Adidas\Soccer shoes_A\COPA\TURF COPA PURE II LEAGUE-W.JPG" />
+    <Content Include="Anh TheThao\Adidas\Soccer shoes_A\COPA\TURF COPA PURE.JPG" />
+    <Content Include="Anh TheThao\Adidas\Soccer shoes_A\Fredator\FIRM GROUND LOW PREDATOR ACCURACY-OR.JPG" />
+    <Content Include="Anh TheThao\Adidas\Soccer shoes_A\Fredator\FIRM GROUND LOW PREDATOR ACCURACY.1-P.JPG" />
+    <Content Include="Anh TheThao\Adidas\Soccer shoes_A\Fredator\PREDATOR ELITE-B.JPG" />
+    <Content Include="Anh TheThao\Adidas\Soccer shoes_A\Fredator\PREDATOR ELITE-Y.JPG" />
+    <Content Include="Anh TheThao\Adidas\Soccer shoes_A\Fredator\PREDATOR FREESTYLE-B.JPG" />
+    <Content Include="Anh TheThao\Adidas\Soccer shoes_A\Fredator\PREDATOR FREESTYLE-W.JPG" />
+    <Content Include="Anh TheThao\Adidas\Soccer shoes_A\Fredator\PREDATOR FREESTYLE-WR.JPG" />
+    <Content Include="Anh TheThao\Adidas\Soccer shoes_A\Fredator\TURF PREDATOR 24 LEAGUE LOW-B.JPG" />
+    <Content Include="Anh TheThao\Adidas\Soccer shoes_A\Fredator\TURF PREDATOR 24 LEAGUE LOW-BW.JPG" />
+    <Content Include="Anh TheThao\Adidas\Soccer shoes_A\Fredator\TURF PREDATOR 24 LEAGUE LOW-Y.JPG" />
+    <Content Include="Anh TheThao\Adidas\Soccer shoes_A\Fredator\TURF PREDATOR 24.JPG" />
+    <Content Include="Anh TheThao\banner-top.jpg" />
+    <Content Include="Anh TheThao\Banner_adidas.mp4" />
+    <Content Include="Anh TheThao\LogoEA.jpg" />
+    <Content Include="Anh TheThao\Mizuno\logo-mizuno.jpg" />
+    <Content Include="Anh TheThao\Mizuno\mizuni-icon.jpg" />
+    <Content Include="Anh TheThao\Mizuno\Quan Ao TT_M\CAMO-BLUE.JPG" />
+    <Content Include="Anh TheThao\Mizuno\Quan Ao TT_M\CAMO-PNIK.JPG" />
+    <Content Include="Anh TheThao\Mizuno\Quan Ao TT_M\CASUAL TEE-B.JPG" />
+    <Content Include="Anh TheThao\Mizuno\Quan Ao TT_M\CORE DRIVEN GRAPHIC TEE-GRAY.JPG" />
+    <Content Include="Anh TheThao\Mizuno\Quan Ao TT_M\GAME JERSEY SR-B NAVY.jpg" />
+    <Content Include="Anh TheThao\Mizuno\Quan Ao TT_M\IMPULSE CORE TEE-Y.JPG" />
+    <Content Include="Anh TheThao\Mizuno\Quan Ao TT_M\LONG SLEEVE SR-B.JPG" />
+    <Content Include="Anh TheThao\Mizuno\Quan Ao TT_M\MIZUNO 72MAA006-B.JPG" />
+    <Content Include="Anh TheThao\Mizuno\Quan Ao TT_M\PANT SR-GRAY.JPG" />
+    <Content Include="Anh TheThao\Mizuno\Quan Ao TT_M\SWEAT HOODY SR-B.JPG" />
+    <Content Include="Anh TheThao\Mizuno\Quan Ao TT_M\SWEAT HOODY SR-GRAY.jpg" />
+    <Content Include="Anh TheThao\Mizuno\Quan Ao TT_M\SWEAT PANT SR-B.JPG" />
+    <Content Include="Anh TheThao\Mizuno\Quan Ao TT_M\TEE SR-B.jpg" />
+    <Content Include="Anh TheThao\Mizuno\Quan Ao TT_M\TEE SR-GR.jpg" />
+    <Content Include="Anh TheThao\Mizuno\Quan Ao TT_M\TRACK JACKET SR-B NAVY.JPG" />
+    <Content Include="Anh TheThao\Mizuno\Soccer_M\ALPHA PRO TF_WY.JPG" />
+    <Content Include="Anh TheThao\Mizuno\Soccer_M\NEO 2 SELECT TF_BLACK.jpg" />
+    <Content Include="Anh TheThao\Mizuno\Soccer_M\NEO SALE PRO TF_WY.jpg" />
+    <Content Include="Anh TheThao\Mizuno\Soccer_M\NEO SALE PRO TF_YELLOW.jpg" />
+    <Content Include="Anh TheThao\Mizuno\Soccer_M\SALA BETA JAPAN TF_RED.JPG" />
+    <Content Include="Anh TheThao\Mizuno\Soccer_M\SALA BETA JAPAN TF_WHITE.JPG" />
+    <Content Include="Anh TheThao\Mizuno\Soccer_M\SALA CLUB TF_BLUE.JPG" />
+    <Content Include="Anh TheThao\Mizuno\Soccer_M\SALA CLUB TF_ORANG.JPG" />
+    <Content Include="Anh TheThao\Mizuno\Soccer_M\SALA CLUB TF_WBR.JPG" />
+    <Content Include="Anh TheThao\Mizuno\Soccer_M\SALA CLUB TF_WR.JPG" />
+    <Content Include="Anh TheThao\Mizuno\Soccer_M\SALA JAPAN TF_WR.JPG" />
+    <Content Include="Anh TheThao\Mizuno\Soccer_M\SALA JAPAN TF_YR.JPG" />
+    <Content Include="Anh TheThao\Mizuno\Volleyball_M\THUDER BLADE Z-BLACK.JPG" />
+    <Content Include="Anh TheThao\Mizuno\Volleyball_M\THUDER BLADE Z-BLUE.JPG" />
+    <Content Include="Anh TheThao\Mizuno\Volleyball_M\THUDER BLADE Z-R.JPG" />
+    <Content Include="Anh TheThao\Mizuno\Volleyball_M\THUDER BLADE Z-SILVER.JPG" />
+    <Content Include="Anh TheThao\Mizuno\Volleyball_M\THUDER BLADE Z-WY.JPG" />
+    <Content Include="Anh TheThao\Mizuno\Volleyball_M\THUDER BLADE Z8-R.JPG" />
+    <Content Include="Anh TheThao\Mizuno\Volleyball_M\THUNDER BLADE Z MID-BW.JPG" />
+    <Content Include="Anh TheThao\Mizuno\Volleyball_M\THUNDER BLADE Z MID-WRY.JPG" />
+    <Content Include="Anh TheThao\Mizuno\Volleyball_M\WAVE DIMENSION-R.jpg" />
+    <Content Include="Anh TheThao\Mizuno\Volleyball_M\WAVE LIGHTNING NEO-BLUE.jpg" />
+    <Content Include="Anh TheThao\Mizuno\Volleyball_M\WAVE LIGHTNING NEO-RED.jpg" />
+    <Content Include="Anh TheThao\Mizuno\Volleyball_M\WAVE LIGHTNING Z8-W.JPG" />
+    <Content Include="Anh TheThao\Mizuno\Volleyball_M\WAVE MOMENTUM 2 MID-B.JPG" />
+    <Content Include="Anh TheThao\Mizuno\Volleyball_M\WAVE MOMENTUM 3-R.JPG" />
+    <Content Include="Anh TheThao\Mizuno\Volleyball_M\WAVE MOMENTUM 3-W.JPG" />
+    <Content Include="Anh TheThao\NewBalance\newbalance_logo.jpg" />
+    <Content Include="Anh TheThao\Nike\Basketball_N\Air Jordan 1 Mid-B.JPG" />
+    <Content Include="Anh TheThao\Nike\Basketball_N\Air Jordan 1 Mid-BLUE.JPG" />
+    <Content Include="Anh TheThao\Nike\Basketball_N\Air Jordan 1 Mid-BW.JPG" />
+    <Content Include="Anh TheThao\Nike\Basketball_N\Air Jordan 1 Mid-W.JPG" />
+    <Content Include="Anh TheThao\Nike\Basketball_N\Air Jordan 1 Mid-Y.JPG" />
+    <Content Include="Anh TheThao\Nike\Basketball_N\Air Jordan 4 Retro-FCOLOR.JPG" />
+    <Content Include="Anh TheThao\Nike\Basketball_N\Air Jordan 4 Retro-W.JPG" />
+    <Content Include="Anh TheThao\Nike\Basketball_N\Air Jordan Legacy 312 Low-B.JPG" />
+    <Content Include="Anh TheThao\Nike\Basketball_N\Air Jordan Legacy 312 Low-BR.JPG" />
+    <Content Include="Anh TheThao\Nike\Basketball_N\Air Jordan Legacy 312 Low-WB.JPG" />
+    <Content Include="Anh TheThao\Nike\Basketball_N\Air Jordan Legacy 312 Low-WBLUE.JPG" />
+    <Content Include="Anh TheThao\Nike\Basketball_N\Jordan Nu Retro 1 Low-BACKBLUE.JPG" />
+    <Content Include="Anh TheThao\Nike\Basketball_N\Jordan Nu Retro 1 Low-BR.JPG" />
+    <Content Include="Anh TheThao\Nike\Basketball_N\Jordan Nu Retro 1 Low-BRW.JPG" />
+    <Content Include="Anh TheThao\Nike\Basketball_N\Jordan Nu Retro 1 Low-WB.JPG" />
+    <Content Include="Anh TheThao\Nike\Basketball_N\LeBron NXXT Gen AMPD EP-BLUE.JPG" />
+    <Content Include="Anh TheThao\Nike\Basketball_N\LeBron NXXT Gen AMPD EP-FCOLOR1.JPG" />
+    <Content Include="Anh TheThao\Nike\Basketball_N\LeBron NXXT Gen AMPD EP-FCOLOR2.JPG" />
+    <Content Include="Anh TheThao\Nike\Basketball_N\LeBron NXXT Gen AMPD EP-W.JPG" />
+    <Content Include="Anh TheThao\Nike\Basketball_N\LeBron NXXT Gen AMPD EP-WB.JPG" />
+    <Content Include="Anh TheThao\Nike\Basketball_N\LeBron Witness 8 EP-B.JPG" />
+    <Content Include="Anh TheThao\Nike\Basketball_N\LeBron Witness 8 EP-BLACK.JPG" />
+    <Content Include="Anh TheThao\Nike\Basketball_N\LeBron Witness 8 EP-FCLOLOR.JPG" />
+    <Content Include="Anh TheThao\Nike\Basketball_N\LeBron Witness 8 EP-W.JPG" />
+    <Content Include="Anh TheThao\Nike\Basketball_N\LeBron XXI EP.JPG" />
+    <Content Include="Anh TheThao\Nike\Basketball_N\Luka 2 PF-COLORFULL.JPG" />
+    <Content Include="Anh TheThao\Nike\Basketball_N\Luka 2 PF-GOLD.JPG" />
+    <Content Include="Anh TheThao\Nike\Basketball_N\Luka 2 PF-W.JPG" />
+    <Content Include="Anh TheThao\Nike\Basketball_N\Luka 2 PF-WB.JPG" />
+    <Content Include="Anh TheThao\Nike\Basketball_N\Nike G.T. Jump 2 ASW EP.JPG" />
+    <Content Include="Anh TheThao\Nike\Basketball_N\Nike G.T. Jump 2 EP %27Shaedon Sharpe%27.JPG" />
+    <Content Include="Anh TheThao\Nike\Basketball_N\Nike G.T. Jump 2 EP.JPG" />
+    <Content Include="Anh TheThao\Nike\Basketball_N\Tatum 2 %27Vortex%27 PF.JPG" />
+    <Content Include="Anh TheThao\Nike\logo-nike.jpg" />
+    <Content Include="Anh TheThao\Nike\nike-icon.jpg" />
+    <Content Include="Anh TheThao\Nike\Soccer_N\Nike Jr. Phantom GX 2 Academy LV8.JPG" />
+    <Content Include="Anh TheThao\Nike\Soccer_N\Nike Jr. Phantom Luna 2 Academy-B.JPG" />
+    <Content Include="Anh TheThao\Nike\Soccer_N\Nike Mercurial Superfly 9 Elite.JPG" />
+    <Content Include="Anh TheThao\Nike\Soccer_N\Nike Mercurial Vapor 15 Academy-B.JPG" />
+    <Content Include="Anh TheThao\Nike\Soccer_N\Nike Mercurial Vapor 15 Academy-W.JPG" />
+    <Content Include="Anh TheThao\Nike\Soccer_N\Nike Mercurial Vapor 15 Academy-Y.JPG" />
+    <Content Include="Anh TheThao\Nike\Soccer_N\Nike Mercurial Vapor 15 Club-BLACK.JPG" />
+    <Content Include="Anh TheThao\Nike\Soccer_N\Nike Mercurial Vapor 15 Club-R.JPG" />
+    <Content Include="Anh TheThao\Nike\Soccer_N\Nike Mercurial Vapor 15 Club-W.JPG" />
+    <Content Include="Anh TheThao\Nike\Soccer_N\Nike Mercurial Vapor 15 Club-WB.JPG" />
+    <Content Include="Anh TheThao\Nike\Soccer_N\Nike Mercurial Vapor 15 Elite-B.JPG" />
+    <Content Include="Anh TheThao\Nike\Soccer_N\Nike Mercurial Vapor 15 Elite-W.JPG" />
+    <Content Include="Anh TheThao\Nike\Soccer_N\Nike Mercurial Vapor 15 Elite-WR.JPG" />
+    <Content Include="Anh TheThao\Nike\Soccer_N\Nike Phantom GX 2 Elite-WB.JPG" />
+    <Content Include="Anh TheThao\Nike\Soccer_N\Nike Phantom GX Academy.JPG" />
+    <Content Include="Anh TheThao\Nike\Soccer_N\Nike Phantom Luna 2 Academy-B.JPG" />
+    <Content Include="Anh TheThao\Nike\Soccer_N\Nike Phantom Luna 2 Academy-WB.JPG" />
+    <Content Include="Anh TheThao\Nike\Soccer_N\Nike Phantom Luna 2 Elite By You-B.JPG" />
+    <Content Include="Anh TheThao\Nike\Soccer_N\Nike Phantom Luna 2 Elite By You-BLACK.JPG" />
+    <Content Include="Anh TheThao\Nike\Soccer_N\Nike Phantom Luna 2 Elite By You-P.JPG" />
+    <Content Include="Anh TheThao\Nike\Soccer_N\Nike Phantom Luna 2 Elite By You-R.JPG" />
+    <Content Include="Anh TheThao\Nike\Soccer_N\Nike Phantom Luna 2 Elite By You-W.JPG" />
+    <Content Include="Anh TheThao\Nike\Soccer_N\Nike Phantom Luna 2 Elite By You-Y.JPG" />
+    <Content Include="Anh TheThao\Nike\Soccer_N\Nike Phantom Luna 2 Elite LV8-B.JPG" />
+    <Content Include="Anh TheThao\Nike\Soccer_N\Nike Phantom Luna 2 Elite SE-OR.JPG" />
+    <Content Include="Anh TheThao\Nike\Soccer_N\Nike Phantom Luna Elite SE-V.JPG" />
+    <Content Include="Anh TheThao\Nike\Soccer_N\Nike Superfly 9 Academy Mercurial Dream Speed-R.JPG" />
+    <Content Include="Anh TheThao\Nike\Soccer_N\Nike Superfly 9 Academy Mercurial Dream Speed.JPG" />
+    <Content Include="Anh TheThao\Nike\Soccer_N\Nike Superfly 9 Elite Mercurial Dream Speed.JPG" />
+    <Content Include="Anh TheThao\Nike\Soccer_N\Nike Vapor 15 Elite Mercurial Dream Speed.JPG" />
+    <Content Include="Anh TheThao\Nike\Soccer_N\Nike Zoom Mercurial Superfly 9 Elite KM FG-B.JPG" />
+    <Content Include="Anh TheThao\Puma\FUTURE 7 ULTIMATE.jpg" />
+    <Content Include="Anh TheThao\Puma\puma_logo.jpg" />
+    <Content Include="Anh TheThao\UnderArmour\underarmour_logo.jpg" />
+    <Content Include="Areas\Admin\Content\css\bootstrap-social.css" />
+    <Content Include="Areas\Admin\Content\css\bootstrap-theme.min.css" />
+    <Content Include="Areas\Admin\Content\css\bootstrap.min.css" />
+    <Content Include="Areas\Admin\Content\css\dangnhap.css" />
+    <Content Include="Areas\Admin\Content\css\dataTables\dataTables.bootstrap.css" />
+    <Content Include="Areas\Admin\Content\css\dataTables\dataTables.responsive.css" />
+    <Content Include="Areas\Admin\Content\css\font-awesome.min.css" />
+    <Content Include="Areas\Admin\Content\css\login.css" />
+    <Content Include="Areas\Admin\Content\css\metisMenu.min.css" />
+    <Content Include="Areas\Admin\Content\css\morris.css" />
+    <Content Include="Areas\Admin\Content\css\startmin.css" />
+    <Content Include="Areas\Admin\Content\css\test.css" />
+    <Content Include="Areas\Admin\Content\css\timeline.css" />
+    <Content Include="Areas\Admin\Content\fonts\fontawesome-webfont.svg" />
+    <Content Include="Areas\Admin\Content\fonts\glyphicons-halflings-regular.svg" />
+    <Content Include="Areas\Admin\Content\js\bootstrap.min.js" />
+    <Content Include="Areas\Admin\Content\js\dataTables\dataTables.bootstrap.min.js" />
+    <Content Include="Areas\Admin\Content\js\dataTables\jquery.dataTables.min.js" />
+    <Content Include="Areas\Admin\Content\js\flot-data.js" />
+    <Content Include="Areas\Admin\Content\js\flot\excanvas.min.js" />
+    <Content Include="Areas\Admin\Content\js\flot\jquery.colorhelpers.js" />
+    <Content Include="Areas\Admin\Content\js\flot\jquery.flot.canvas.js" />
+    <Content Include="Areas\Admin\Content\js\flot\jquery.flot.categories.js" />
+    <Content Include="Areas\Admin\Content\js\flot\jquery.flot.crosshair.js" />
+    <Content Include="Areas\Admin\Content\js\flot\jquery.flot.errorbars.js" />
+    <Content Include="Areas\Admin\Content\js\flot\jquery.flot.fillbetween.js" />
+    <Content Include="Areas\Admin\Content\js\flot\jquery.flot.image.js" />
+    <Content Include="Areas\Admin\Content\js\flot\jquery.flot.js" />
+    <Content Include="Areas\Admin\Content\js\flot\jquery.flot.navigate.js" />
+    <Content Include="Areas\Admin\Content\js\flot\jquery.flot.pie.js" />
+    <Content Include="Areas\Admin\Content\js\flot\jquery.flot.resize.js" />
+    <Content Include="Areas\Admin\Content\js\flot\jquery.flot.selection.js" />
+    <Content Include="Areas\Admin\Content\js\flot\jquery.flot.stack.js" />
+    <Content Include="Areas\Admin\Content\js\flot\jquery.flot.symbol.js" />
+    <Content Include="Areas\Admin\Content\js\flot\jquery.flot.threshold.js" />
+    <Content Include="Areas\Admin\Content\js\flot\jquery.flot.time.js" />
+    <Content Include="Areas\Admin\Content\js\flot\jquery.flot.tooltip.min.js" />
+    <Content Include="Areas\Admin\Content\js\jquery.min.js" />
+    <Content Include="Areas\Admin\Content\js\metisMenu.min.js" />
+    <Content Include="Areas\Admin\Content\js\morris-data.js" />
+    <Content Include="Areas\Admin\Content\js\morris.min.js" />
+    <Content Include="Areas\Admin\Content\js\raphael.min.js" />
+    <Content Include="Areas\Admin\Content\js\startmin.js" />
+    <Content Include="bin\CuaHangDoTheThao.dll" />
+    <Content Include="bin\CuaHangDoTheThao.pdb" />
+    <Content Include="bin\EntityFramework.dll" />
+    <Content Include="bin\EntityFramework.SqlServer.dll" />
+    <Content Include="bin\EntityFramework.SqlServer.xml" />
+    <Content Include="bin\EntityFramework.xml" />
+    <Content Include="bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll" />
+    <Content Include="bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml" />
+    <Content Include="bin\Microsoft.Web.Infrastructure.dll" />
+    <Content Include="bin\PagedList.dll" />
+    <Content Include="bin\PagedList.Mvc.dll" />
+    <Content Include="bin\PagedList.Mvc.xml" />
+    <Content Include="bin\PagedList.xml" />
+    <Content Include="bin\roslyn\csc.exe" />
+    <Content Include="bin\roslyn\csi.exe" />
+    <Content Include="bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll" />
+    <Content Include="bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll" />
+    <Content Include="bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll" />
+    <Content Include="bin\roslyn\Microsoft.CodeAnalysis.dll" />
+    <Content Include="bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll" />
+    <Content Include="bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll" />
+    <Content Include="bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll" />
+    <Content Include="bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll" />
+    <Content Include="bin\roslyn\Microsoft.Win32.Primitives.dll" />
+    <Content Include="bin\roslyn\System.AppContext.dll" />
+    <Content Include="bin\roslyn\System.Collections.Immutable.dll" />
+    <Content Include="bin\roslyn\System.Console.dll" />
+    <Content Include="bin\roslyn\System.Diagnostics.DiagnosticSource.dll" />
+    <Content Include="bin\roslyn\System.Diagnostics.FileVersionInfo.dll" />
+    <Content Include="bin\roslyn\System.Diagnostics.StackTrace.dll" />
+    <Content Include="bin\roslyn\System.Globalization.Calendars.dll" />
+    <Content Include="bin\roslyn\System.IO.Compression.dll" />
+    <Content Include="bin\roslyn\System.IO.Compression.ZipFile.dll" />
+    <Content Include="bin\roslyn\System.IO.FileSystem.dll" />
+    <Content Include="bin\roslyn\System.IO.FileSystem.Primitives.dll" />
+    <Content Include="bin\roslyn\System.Net.Http.dll" />
+    <Content Include="bin\roslyn\System.Net.Sockets.dll" />
+    <Content Include="bin\roslyn\System.Reflection.Metadata.dll" />
+    <Content Include="bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll" />
+    <Content Include="bin\roslyn\System.Security.Cryptography.Algorithms.dll" />
+    <Content Include="bin\roslyn\System.Security.Cryptography.Encoding.dll" />
+    <Content Include="bin\roslyn\System.Security.Cryptography.Primitives.dll" />
+    <Content Include="bin\roslyn\System.Security.Cryptography.X509Certificates.dll" />
+    <Content Include="bin\roslyn\System.Text.Encoding.CodePages.dll" />
+    <Content Include="bin\roslyn\System.Threading.Tasks.Extensions.dll" />
+    <Content Include="bin\roslyn\System.ValueTuple.dll" />
+    <Content Include="bin\roslyn\System.Xml.ReaderWriter.dll" />
+    <Content Include="bin\roslyn\System.Xml.XmlDocument.dll" />
+    <Content Include="bin\roslyn\System.Xml.XPath.dll" />
+    <Content Include="bin\roslyn\System.Xml.XPath.XDocument.dll" />
+    <Content Include="bin\roslyn\vbc.exe" />
+    <Content Include="bin\roslyn\VBCSCompiler.exe" />
+    <Content Include="bin\System.Web.Helpers.dll" />
+    <Content Include="bin\System.Web.Helpers.xml" />
+    <Content Include="bin\System.Web.Mvc.dll" />
+    <Content Include="bin\System.Web.Mvc.xml" />
+    <Content Include="bin\System.Web.Razor.dll" />
+    <Content Include="bin\System.Web.Razor.xml" />
+    <Content Include="bin\System.Web.Webpages.Deployment.dll" />
+    <Content Include="bin\System.Web.Webpages.Deployment.xml" />
+    <Content Include="bin\System.Web.Webpages.dll" />
+    <Content Include="bin\System.Web.Webpages.Razor.dll" />
+    <Content Include="bin\System.Web.Webpages.Razor.xml" />
+    <Content Include="bin\System.Web.Webpages.xml" />
+    <Content Include="content\neworder.html" />
+    <Content Include="content\PagedList.css" />
+    <Content Include="Data\AnhSanPham\FIRM GROUND COPA PURE-W - Copy.JPG" />
+    <Content Include="Data\AnhSanPham\Germany Home 24 - Copy.JPG" />
+    <Content Include="Data\AnhSanPham\LOGO TRAIN ESSENTIALS-B - Copy.jpg" />
+    <Content Include="Data\AnhSanPham\MANCHESTER UNITED Client - Copy.jpg" />
+    <Content Include="Data\AnhSanPham\SPORT STRP POLO - Copy.jpg" />
+    <Content Include="Data\AnhSanPham\TURF COPA PURE II LEAGUE-W - Copy.JPG" />
+    <Content Include="Data\AnhSanPham\TURF PREDATOR 24 LEAGUE LOW-B - Copy.JPG" />
+    <Content Include="Global.asax" />
+    <Content Include="icon\recycle-bin-2_.png" />
+    <Content Include="images\bar_bg.gif" />
+    <Content Include="images\bg.jpg" />
+    <Content Include="images\csscreme.jpg" />
+    <Content Include="images\dng_logo.jpg" />
+    <Content Include="images\footer_bg.gif" />
+    <Content Include="images\header_bg.jpg" />
+    <Content Include="images\intro1.jpg" />
+    <Content Include="images\intro2.jpg" />
+    <Content Include="images\intro3.jpg" />
+    <Content Include="images\intro4.jpg" />
+    <Content Include="images\intro5.jpg" />
+    <Content Include="images\intro6.jpg" />
+    <Content Include="images\intro7.jpg" />
+    <Content Include="images\intro8.jpg" />
+    <Content Include="images\link_bg.gif" />
+    <Content Include="images\menu_bg.gif" />
+    <Content Include="images\menu_divider.gif" />
+    <Content Include="images\menu_title_bg.gif" />
+    <Content Include="images\navbullet.png" />
+    <Content Include="images\payment.gif" />
+    <Content Include="images\shopping-cart-off-outline-rounded.jpg" />
+    <Content Include="images\shoppingcart.png" />
+    <Content Include="images\slider_bg.gif" />
+    <Content Include="images\tantrang1.jpg" />
+    <Content Include="images\tantrang2.jpg" />
+    <Content Include="images\tantrang3.jpg" />
+    <Content Include="images\tantrang4.jpg" />
+    <Content Include="images\topbanner-1.jpg" />
+    <Content Include="images\topbanner-2.jpg" />
+    <Content Include="js\JavaScript.js" />
+    <Content Include="Models\Model1.Context.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>Model1.edmx</DependentUpon>
+      <LastGenOutput>Model1.Context.cs</LastGenOutput>
+    </Content>
+    <Content Include="Models\Model1.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>Model1.edmx</DependentUpon>
+      <LastGenOutput>Model1.cs</LastGenOutput>
+    </Content>
+    <Content Include="Theme\iecss.css" />
+    <Content Include="Theme\style.css" />
+    <Content Include="Web.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="App_Start\RouteConfig.cs" />
+    <Compile Include="Areas\Admin\AdminAreaRegistration.cs" />
+    <Compile Include="Areas\Admin\Controllers\HangSanXuatController.cs" />
+    <Compile Include="Areas\Admin\Controllers\LoaiSanPhamController.cs" />
+    <Compile Include="Areas\Admin\Controllers\NhaCungCapController.cs" />
+    <Compile Include="Areas\Admin\Controllers\QLDonHangController.cs" />
+    <Compile Include="Areas\Admin\Controllers\QLSanPhamController.cs" />
+    <Compile Include="Areas\Admin\Controllers\UsersController.cs" />
+    <Compile Include="common\MailHelper.cs" />
+    <Compile Include="Controllers\HomeController.cs" />
+    <Compile Include="Controllers\SanPhamController.cs" />
+    <Compile Include="Controllers\ShoppingCartController.cs" />
+    <Compile Include="Controllers\TaiKhoanController.cs" />
+    <Compile Include="Global.asax.cs">
+      <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="Models\BinhLuan.cs">
+      <DependentUpon>Model1.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\Cart.cs" />
+    <Compile Include="Models\CartItem.cs" />
+    <Compile Include="Models\ChiTietDatHang.cs">
+      <DependentUpon>Model1.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\DatHang.cs">
+      <DependentUpon>Model1.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\HangSanXuat.cs">
+      <DependentUpon>Model1.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\LoaiSanPham.cs">
+      <DependentUpon>Model1.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\LoaiUser.cs">
+      <DependentUpon>Model1.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\Model1.Context.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Model1.Context.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\Model1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Model1.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\Model1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Model1.edmx</DependentUpon>
+    </Compile>
+    <Compile Include="Models\NhaCungCap.cs">
+      <DependentUpon>Model1.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\PhuongThucThanhToan.cs">
+      <DependentUpon>Model1.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\SanPham.cs">
+      <DependentUpon>Model1.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\User.cs">
+      <DependentUpon>Model1.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\ViewDonHangDat.cs" />
+    <Compile Include="obj\Debug\.NETFramework,Version=v4.7.2.AssemblyAttributes.cs" />
+    <Compile Include="obj\Release\.NETFramework,Version=v4.7.2.AssemblyAttributes.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Views\web.config" />
+    <EntityDeploy Include="Models\Model1.edmx">
+      <Generator>EntityModelCodeGenerator</Generator>
+      <LastGenOutput>Model1.Designer.cs</LastGenOutput>
+    </EntityDeploy>
+    <Content Include="Models\Model1.edmx.diagram">
+      <DependentUpon>Model1.edmx</DependentUpon>
+    </Content>
+    <Content Include="Areas\Admin\Views\web.config" />
+    <Content Include="Areas\Admin\Views\Shared\_Layout_admin.cshtml" />
+    <Content Include="Areas\Admin\Content\fonts\fontawesome-webfont.eot" />
+    <Content Include="Areas\Admin\Content\fonts\fontawesome-webfont.ttf" />
+    <Content Include="Areas\Admin\Content\fonts\fontawesome-webfont.woff" />
+    <Content Include="Areas\Admin\Content\fonts\fontawesome-webfont.woff2" />
+    <Content Include="Areas\Admin\Content\fonts\FontAwesome.otf" />
+    <Content Include="Areas\Admin\Content\fonts\glyphicons-halflings-regular.eot" />
+    <Content Include="Areas\Admin\Content\fonts\glyphicons-halflings-regular.ttf" />
+    <Content Include="Areas\Admin\Content\fonts\glyphicons-halflings-regular.woff" />
+    <Content Include="Areas\Admin\Content\fonts\glyphicons-halflings-regular.woff2" />
+    <Content Include="Areas\Admin\Views\QLSanPham\QLDSSanPham.cshtml" />
+    <Content Include="Areas\Admin\Views\QLSanPham\ChiTietSanPham.cshtml" />
+    <Content Include="Areas\Admin\Views\QLSanPham\ThemSP.cshtml" />
+    <Content Include="Areas\Admin\Views\QLSanPham\CapNhatSP.cshtml" />
+    <Content Include="Areas\Admin\Views\Users\DanhSach.cshtml" />
+    <Content Include="Areas\Admin\Views\Users\Edit.cshtml" />
+    <Content Include="Areas\Admin\Views\Users\Detail.cshtml" />
+    <Content Include="Areas\Admin\Views\HangSanXuat\DanhSach.cshtml" />
+    <Content Include="Areas\Admin\Views\HangSanXuat\Create.cshtml" />
+    <Content Include="Areas\Admin\Views\HangSanXuat\Edit.cshtml" />
+    <Content Include="Areas\Admin\Views\LoaiSanPham\DanhSach.cshtml" />
+    <Content Include="Areas\Admin\Views\LoaiSanPham\Create.cshtml" />
+    <Content Include="Areas\Admin\Views\LoaiSanPham\Edit.cshtml" />
+    <Content Include="Areas\Admin\Views\LoaiSanPham\Detail.cshtml" />
+    <Content Include="Areas\Admin\Views\Users\DangKy.cshtml" />
+    <Content Include="Areas\Admin\Views\NhaCungCap\DanhSach.cshtml" />
+    <Content Include="Areas\Admin\Views\NhaCungCap\Create.cshtml" />
+    <Content Include="Areas\Admin\Views\NhaCungCap\Edit.cshtml" />
+    <Content Include="Areas\Admin\Views\NhaCungCap\Delete.cshtml" />
+    <Content Include="Areas\Admin\Views\NhaCungCap\Detail.cshtml" />
+    <Content Include="Areas\Admin\Views\QLDonHang\DonHangDaDat.cshtml" />
+    <Content Include="Areas\Admin\Views\QLDonHang\DonHangHoanThanh.cshtml" />
+    <Content Include="Areas\Admin\Views\QLDonHang\DanhSach.cshtml" />
+    <Content Include="Areas\Admin\Views\QLDonHang\DanhSachHD.cshtml" />
+    <Content Include="content\_LayoutMail.cshtml" />
+    <Content Include=".vs\CuaHangDoTheThao\config\applicationhost.config" />
+    <Content Include=".vs\ProjectSettings.json" />
+    <Content Include=".vs\slnx.sqlite" />
+    <Content Include=".vs\VSWorkspaceState.json" />
+    <Content Include="bin\CuaHangDoTheThao.dll.config" />
+    <Content Include="bin\roslyn\csc.exe.config" />
+    <Content Include="bin\roslyn\csc.rsp" />
+    <Content Include="bin\roslyn\csi.exe.config" />
+    <Content Include="bin\roslyn\csi.rsp" />
+    <Content Include="bin\roslyn\Microsoft.CSharp.Core.targets" />
+    <Content Include="bin\roslyn\Microsoft.Managed.Core.targets" />
+    <Content Include="bin\roslyn\Microsoft.VisualBasic.Core.targets" />
+    <Content Include="bin\roslyn\vbc.exe.config" />
+    <Content Include="bin\roslyn\vbc.rsp" />
+    <Content Include="bin\roslyn\VBCSCompiler.exe.config" />
+    <None Include="packages.config" />
+    <Content Include="Views\Shared\layout.cshtml" />
+    <Content Include="Views\SanPham\DanhSachSanPham.cshtml" />
+    <Content Include="Views\Home\TrangChu.cshtml" />
+    <Content Include="Views\Home\LienHe.cshtml" />
+    <Content Include="Views\SanPham\ChiTietSanPham.cshtml" />
+    <Content Include="Views\SanPham\ThemSp.cshtml" />
+    <Content Include="Views\SanPham\CapNhatSP.cshtml" />
+    <Content Include="Views\ShoppingCart\ShowGioHang.cshtml" />
+    <Content Include="Views\ShoppingCart\GioHang.cshtml" />
+    <Content Include="Views\TaiKhoan\DangKy.cshtml" />
+    <Content Include="Views\TaiKhoan\DangNhap.cshtml" />
+    <Content Include="Views\ShoppingCart\ThanhToan_ThanhCong.cshtml" />
+    <Content Include="Views\Home\GioiThieu.cshtml" />
+    <Content Include="Views\Home\TraCuuDonHang.cshtml" />
+    <Content Include="Views\TaiKhoan\ThongTinTaiKhoan.cshtml" />
+    <Content Include="Views\TaiKhoan\DangNhap_ThanhCong.cshtml" />
+    <Content Include="Views\TaiKhoan\DangKy_ThanhCong.cshtml" />
+    <Content Include="Views\TaiKhoan\CapNhat.cshtml" />
+    <Content Include="Views\Cart\Index.cshtml" />
+    <Content Include="Views\Cart\Payment.cshtml" />
+    <Content Include="Views\Cart\Success.cshtml" />
+    <Content Include="Views\Cart\UnSuccess.cshtml" />
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include=".vs\CuaHangDoTheThao\v16\" />
+    <Folder Include="Anh TheThao\Nike\Running_N\" />
+    <Folder Include="App_Code\" />
+    <Folder Include="App_Data\" />
+    <Folder Include="Areas\Admin\Models\" />
+    <Folder Include="Data\Avarta\" />
+    <Folder Include="js\index.js\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{508349B6-6B84-4DF5-91F0-309BEEBAD82D}" />
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>50725</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>https://localhost:44383/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

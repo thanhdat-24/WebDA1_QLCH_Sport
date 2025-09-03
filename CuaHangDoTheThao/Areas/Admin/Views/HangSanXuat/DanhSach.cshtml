@@ -1,0 +1,61 @@
+﻿@model IEnumerable<CuaHangDoTheThao.Models.HangSanXuat>
+
+@{
+    ViewBag.Title = "Danh sách hãng sản xuất";
+    Layout = "~/Areas/Admin/Views/Shared/_Layout_admin.cshtml";
+}
+
+<div class="container" style="margin:100px 0px;">
+    <div class="row">
+        <div class="col-md-12">
+            <h3>Danh sách nhà cung cấp</h3>
+            <div class="title_box"><a class="title_box" href="~/Admin/HangSanXuat/Create">Thêm Hãng Sản Xuất </a></div>
+            <table class="styled-table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Tên Hãng sản xuất</th>
+                        <th>Hành động</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <td>@item.ID</td>
+                            <td>@Html.DisplayFor(modelItem => item.TenHangSanXuat)</td>
+                            <td>
+                                <a href="~/Admin/HangSanXuat/Edit?id=@item.ID" class="action-link">Sửa</a>
+                                <a href="#" onclick="xoaHSX(@item.ID)" class="action-link">Xóa</a>
+                                <a href="~/Admin/HangSanXuat/Detail?id=@item.ID" class="action-link">Chi tiết</a>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+@section script{
+    <script>
+        var xoaHSX= function(id)
+        {
+            if (confirm("Bạn có muốn xóa hay không") == true) {
+                location.href = '/Admin/HangSanXuat/Delete?id=' + id;
+            }
+        }
+    </script>
+}
+@section search{
+    <li class="sidebar-search">
+        <form action="~/Admin/HangSanXuat/DanhSach" method="post" class="input-group custom-search-form">
+            <input type="text" class="form-control" name="name" placeholder="Search..." autocomplete="off">
+            <span class="input-group-btn">
+                <button class="btn btn-primary" type="submit">
+                    <i class="fa fa-search"></i>
+                </button>
+            </span>
+        </form>
+        <!-- /input-group -->
+    </li>
+}

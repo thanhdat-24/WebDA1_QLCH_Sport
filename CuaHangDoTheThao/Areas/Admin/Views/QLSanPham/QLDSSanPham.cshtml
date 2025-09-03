@@ -1,0 +1,136 @@
+﻿@using PagedList;
+@using PagedList.Mvc;
+@model PagedList.IPagedList<CuaHangDoTheThao.Models.SanPham>
+
+@using CuaHangDoTheThao.Models;
+
+<link href="~/Areas/Admin/Content/css/test.css" rel="stylesheet">
+
+@{
+    ViewBag.Title = "QLDSSanPham";
+    Layout = "~/Areas/Admin/Views/Shared/_Layout_admin.cshtml";
+    EASportStoreEntities db = new EASportStoreEntities();
+}
+
+<div class="container" style="margin:100px 0px; width:1500px">
+    <div class="row">
+        <div class="col-md-12">
+            <h3>Danh sách Sản Phẩm</h3>
+            <div>
+
+                <form action="QLDSSanPham" method="get" class="form-inline">
+                    @{
+                        var nhacc = db.NhaCungCaps.ToList();
+                        <select class="form-inline" name="IDNCC" onchange="this.form.submit()">
+                            <option value="NULL"> Chọn nhà cung cấp</option>
+                            @foreach (var item in nhacc)
+                            {
+                                <option value="@item.IDNCC" @(item.IDNCC == ViewBag.IDNCC ? "selected" : "")>@item.TenNhaCungCap</option>
+                            }
+                        </select>
+                    }
+                    @{
+                        var loaiSP = db.LoaiSanPhams.ToList();
+                        <select class="form-inline" name="IDLSP" onchange="this.form.submit()">
+                            <option>Chọn loại sản phẩm</option>
+                            @foreach (var item in loaiSP)
+                            {
+
+                                <option value="@item.IDLoaiSP" @(item.IDLoaiSP == ViewBag.IDLSP ? "selected" : "")>@item.TenLoaiSP</option>
+                            }
+                        </select>
+                    }
+
+                </form>
+                <div>
+                    <a href="~/Admin/QLSanPham/ThemSP" class="btn btn-sm btn-primary"><i class="fa-solid fa-pen"></i> Thêm Sản Phẩm </a><br />
+                </div>
+                     
+            </div>
+            <table class="styled-table">
+                <thead>
+                    <tr>
+                        <th>Tên Sản Phẩm</th>
+                        <th>Trạng thái</th>
+                        <th>Ảnh</th>
+                        <th>Giá Vốn</th>
+                        <th>Giá</th>
+                        <th>Giá Khuyến Mãi</th>
+                        <th>Size</th>
+                        <th>Màu sắc</th>
+                        <th>Số lượng</th>
+                        <th>Bảo hành</th>
+                        <th>Chi tiết SP</th>
+                        <th>Hãng SX</th>
+                        <th>Loại</th>
+                        <th>Nhà CC</th>
+                        <th>Hành động</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                    <tr>
+                        <td>@Html.DisplayFor(modelItem => item.TenSanPham)</td>
+                        <td>@Html.DisplayFor(modelItem => item.TrangThai)</td>
+                        <td><img src="~/@item.Anh" style="height:100px;width:100px" /></td>
+                        <td><span>@string.Format("{0:0#,0}", item.GiaVon) đ</span></td>
+                        <td><span>@string.Format("{0:0#,0}", item.Gia) đ</span></td>
+                        <td><span>@string.Format("{0:0#,0}", item.GiaKhuyenMai) đ</span></td>
+                        <td>@Html.DisplayFor(modelItem => item.Size)</td>
+                        <td>@Html.DisplayFor(modelItem => item.MauSac)</td>
+                        <td>@Html.DisplayFor(modelItem => item.SoLuong)</td>
+                        <td>@Html.DisplayFor(modelItem => item.BaoHanh)</td>
+                        <td>@Html.DisplayFor(modelItem => item.ThongTinSanPham)</td>
+                        <td>@Html.DisplayFor(modelItem => item.HangSanXuat.TenHangSanXuat)</td>
+                        <td>@Html.DisplayFor(modelItem => item.LoaiSanPham.TenLoaiSP)</td>
+                        <td>@Html.DisplayFor(modelItem => item.NhaCungCap.TenNhaCungCap)</td>
+                        <td>
+                            <a href="~/Admin/QLSanPham/CapNhatSP?id=@item.IDSanPham" class="btn btn-sm btn-primary"><i class="fa-solid fa-pen"></i></a><br />
+                            <a href="#" onclick="xoaSanPham(@item.IDSanPham)" class="btn btn-sm btn-danger"> <i class="fa-solid fa-trash"></i> </a><br />
+                            <a href="~/Admin/QLSanPham/ChiTietSanPham?id=@item.IDSanPham" class="btn btn-sm btn-info"><i class="fa-solid fa-circle-info"></i></a><br />
+                        </td>
+                    </tr>
+                    }
+                </tbody>
+            </table>
+          <div class="bottom_page">
+                <section class="panel">
+                    <div class="panel-body">
+                        <div class="pull-right">
+                            <!-- Thêm mã phân trang -->
+                            <br />
+                            Trang @(Model.PageCount < Model.PageNumber ? 0 : Model.PageNumber) / @Model.PageCount
+
+                            @Html.PagedListPager(Model, page => Url.Action("QLDSSanPham", new { page }))
+                            <!-- Kết thúc -->
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section script{
+    <script>
+        var xoaSanPham = function (id) {
+            if (confirm("Bạn có muốn xóa hay không") == true) {
+                location.href = '/Admin/QLSanPham/XoaSP?id=' + id;
+            }
+        }
+    </script>
+}
+@section search{
+    <li class="sidebar-search">
+        <form action="~/Admin/QLSanPham/QLDSSanPham" method="post" class="input-group custom-search-form">
+            <input type="text" class="form-control" name="name" placeholder="Search..." autocomplete="off">
+            <span class="input-group-btn">
+                <button class="btn btn-primary" type="submit">
+                    <i class="fa fa-search"></i>
+                </button>
+            </span>
+        </form>
+        <!-- /input-group -->
+    </li>
+}

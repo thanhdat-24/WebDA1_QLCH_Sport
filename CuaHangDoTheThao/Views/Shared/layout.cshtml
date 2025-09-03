@@ -1,0 +1,286 @@
+﻿    
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title>@ViewBag.title</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=windows-1252" />
+    <link href="~/Theme/style.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <link href="~/Areas/Admin/Content/css/bootstrap.min.css" rel="stylesheet" />
+</head>
+<body class="body">
+    <div id="header">
+        <div id="header-top">
+            <div class="item">
+                <a href="#"><img src="~/Anh TheThao/Adidas/adidas-icon.jpg" alt="" style="width:50px; padding-right:10px" /></a>
+                <a href="#"><img src="~/Anh TheThao/Nike/nike-icon.jpg" alt="" style="width:50px; padding-right:10px" /></a>
+                <a href="#"><img src="~/Anh TheThao/NewBalance/newbalance_logo.jpg" alt="" style="width:50px; padding-right:10px" /></a>
+                <a href="#"><img src="~/Anh TheThao/UnderArmour/underarmour_logo.jpg" alt="" style="width:50px; padding-right:10px" /></a>
+
+            </div>
+            <div class="item">
+                <a><img src="~/images/topbanner-1.jpg" style="width:350px; max-height:100%;" /></a>
+            </div>
+            <div class="item">
+                <a><img src="~/images/topbanner-2.jpg" style="width:350px; height:100%" /></a>
+            </div>
+        </div>
+        <div id="header-center">
+            <a href="#"><img src="~/Anh TheThao/LogoEA.jpg" style="width:100px" /></a>
+            <p>Shop.com.vn</p>
+            @using (Html.BeginForm("DanhSachSanPham", "SanPham", FormMethod.Get))
+            {
+
+                @Html.TextBox("searchTenSP", "", new { @id = "search-text", placeholder = "     Sản phẩm cần tìm ?" })
+                <button name="searchTenSP" type="submit" id="search-btn">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+            }
+        </div>
+
+    </div>
+    <div id="menu_tab">
+        <ul class="menu">
+
+            <li class="divider"></li>
+
+            <li>
+
+                <a href="~/Home/TrangChu" class="nav"> Trang Chủ </a>
+            </li>
+
+            <li class="divider"></li>
+
+            <li>
+                <a href="~/SanPham/DanhSachSanPham" class="nav">Sản Phẩm</a>
+            </li>
+
+
+
+
+            <li class="divider"></li>
+
+            <li>
+                <a style="margin-top:-10px" href="~/Home/TraCuuDonHang" class="nav ">Đơn hàng <i class="fa-solid fa-magnifying-glass"></i></a>
+
+            </li>
+            <li class="divider"></li>
+
+            <li>
+                <a href="~/Home/GioiThieu" class="nav">Chính Sách</a>
+
+            </li>
+
+
+
+            <li class="divider"></li>
+
+            <li class="dropdown">
+                <a href="" class="nav"> &#9776;</a>
+                <div class="dropdown-content">
+                    <div class="sub-dropdown">
+                        <a href="/SanPham/DanhSachSanPham" class="sub-dropbtn">Thương Hiệu</a>
+                        <form name="idHangsx" class="sub-dropdown-content" method="get" action="~/SanPham/DanhSachSanPham">
+                            <button class="btn btn-outline-danger" name="idHangsx" type="submit" value="1">
+                                <img src="~/Anh TheThao/Adidas/adidas-icon.jpg" style="width:20px" /> ADIDAS
+                            </button>
+
+                            <button class="btn btn-outline-danger" name="idHangsx" type="submit" value="4">
+                                <img src="~/Anh TheThao/Nike/nike-icon.jpg" style="width:20px" />NIKES
+                            </button>
+
+                            <button class="btn btn-outline-danger" name="idHangsx" type="submit" value="3">
+                                <img src="~/Anh TheThao/Puma/puma_logo.jpg" style="width:20px" />MIZUNO
+                            </button>
+
+                            <button class="btn btn-outline-danger" name="idHangsx" type="submit" value="5">
+                                <img src="~/Anh TheThao/Puma/puma_logo.jpg" style="width:20px" />PUMA
+                            </button>
+                        </form>
+
+                    </div>
+
+
+                    <div class="sub-dropdown">
+                        <a class="sub-dropbtn">Giày</a>
+                        <form name="idLoaisp" class="sub-dropdown-content" method="get" action="~/SanPham/DanhSachSanPham">
+                            <button name="idLoaisp" class="btn btn-outline-danger" type="submit" value="1">Giày Đá Bóng</button>
+                            <button name="idLoaisp" class="btn btn-outline-danger" type="submit" value="2">Giày Chạy Bộ</button>
+                            <button name="idLoaisp" class="btn btn-outline-danger" type="submit" value="3">Giày Bóng Rổ</button>
+                        </form>
+                    </div>
+
+                    <div class="sub-dropdown">
+                        <a class="sub-dropbtn">Quần Áo</a>
+                        <form name="idLoaisp" class="sub-dropdown-content" method="get" action="~/SanPham/DanhSachSanPham">
+                            <button name="idLoaisp" class="btn btn-outline-danger" type="submit" value="4">Áo Tập </button>
+                            <button name="idLoaisp" class="btn btn-outline-danger" type="submit" value="5">Áo Đá Bóng</button>
+                            <button name="idLoaisp" class="btn btn-outline-danger" type="submit" value="6">Đồ Thể Thao</button>
+                        </form>
+                    </div>
+
+                    <div class="sub-dropdown">
+
+                        <button name="idLoaisp" value="7" type="submit" class="sub-dropbtn">Dụng Cụ Thể Thao</button>
+                    </div>
+                </div>
+            </li>
+            <li class="divider"></li>
+
+            <li class="dropdown">
+                <a href="" class="nav">
+                    Tài Khoản
+                    <i style="margin-top:12px;" class="fa-solid fa-user"></i>
+                </a>
+                <div class="dropdown-content">
+                    <div class="sub-dropdown">
+                        <a class="sub-dropbtn" href="~/TaiKhoan/DangNhap">Đăng Nhập</a>
+                        <a class="sub-dropbtn" href="~/TaiKhoan/DangKy">Đăng Ký</a>
+                    </div>
+                </div>
+            </li>
+
+            <li class="divider"></li>
+
+            <li>
+                <a href="~/ShoppingCart/ShowGioHang" class="nav">
+                    Giỏ Hàng
+
+                    <i class="fa-solid fa-bag-shopping fa-xl"></i>
+                </a>
+                @Html.Action("GioHang", "ShoppingCart")
+            </li>
+            <li class="divider"></li>
+
+        </ul>
+    </div>
+
+    <div id="main_container">
+
+        <div id="main_content">
+            <!-- end of menu tab -->
+
+            <div class="left_content">
+
+                <div class="title_box">Sản phẩm mới</div>
+                <div class="slidetr">
+                    <div class="slides">
+                        <div class="border_box">
+                            <div class="product_title"><a href="#">SALA BETA JAPAN TF_RED</a></div>
+                            <div class="product_img"><a href="#"><img src="~/Anh TheThao/Mizuno/Soccer_M/SALA BETA JAPAN TF_RED.JPG" alt="" style="width: 130px; height:140px;" /></a></div>
+                            <div class="prod_price"><span class="reduce">1,200,000 đ</span> <span class="price">1,000,000 đ</span></div>
+                        </div>
+                        <div class="border_box">
+                            <div class="product_title"><a href="#">FUTURE 7 ULTIMATE</a></div>
+                            <div class="product_img"><a href="#"><img src="~/Anh TheThao/Puma/FUTURE 7 ULTIMATE.jpg" alt="" style="width: 130px; height:140px;" /></a></div>
+                            <div class="prod_price"><span class="reduce">1,000,000 đ</span> <span class="price">900,000 đ</span></div>
+                        </div>
+                        <div class="border_box">
+                            <div class="product_title"><a href="#">FIRM GROUND COPA PURE II ELITE-W</a></div>
+                            <div class="product_img"><a href="#"><img src="~/Anh TheThao/Adidas/Soccer shoes_A/COPA/FIRM GROUND COPA PURE II ELITE-W.JPG" alt="" style="width: 130px; height:140px;" /></a></div>
+                            <div class="prod_price"><span class="reduce">900,000 đ</span> <span class="price">800,000 đ</span></div>
+                        </div>
+                        <div class="border_box">
+                            <div class="product_title"><a href="#">ALPHA PRO TF_WY</a></div>
+                            <div class="product_img"><a href="#"><img src="~/Anh TheThao/Mizuno/Soccer_M/NEO SALE PRO TF_WY.jpg" alt="" style="width: 130px; height:140px;" /></a></div>
+
+                            <div class="prod_price"><span class="reduce">1,200,000 đ</span> <span class="price">1,000,000 đ</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="title_box">Sản phẩm bán chạy</div>
+                <div class="slidetr">
+                    <div class="slides">
+                        <div class="border_box">
+                            <div class="product_title"><a href="#">Adizero Prime_X_2.0 STRUNG</a></div>
+                            <div class="product_img"><a href="#"><img src="~/Anh TheThao/Adidas/Running shoes_A/Giay_Adizero_Prime_X_2.0_STRUNG.jpg" alt="" style="width: 130px; height:140px;" /></a></div>
+                            <div class="prod_price"><span class="reduce">900,000 đ</span> <span class="price">840,000 đ</span></div>
+                        </div>
+                        <div class="border_box">
+                            <div class="product_title"><a href="#">WAVE MOMENTUM 3</a></div>
+                            <div class="product_img"><a href="#"><img src="~/Anh TheThao/Mizuno/Volleyball_M/WAVE MOMENTUM 3-W.JPG" alt="" style="width: 130px; height:140px;" /></a></div>
+
+                            <div class="prod_price"><span class="reduce">1,000,000 đ</span> <span class="price">890,000 đ</span></div>
+                        </div>
+                        <div class="border_box">
+                            <div class="product_title"><a href="#">Air Jordan 4 Retro</a></div>
+
+                            <div class="product_img"><a href="#"><img src="~/Anh TheThao/Nike/Basketball_N/Air Jordan 4 Retro-W.JPG" alt="" style="width: 130px; height:140px;" /></a></div>
+                            <div class="prod_price"><span class="reduce">999,000 đ</span> <span class="price">899,000 đ</span></div>
+                        </div>
+                        <div class="border_box">
+                            <div class="product_title"><a href="#">LeBron NXXT Gen AMPD EP</a></div>
+                            <div class="product_img"><a href="#"><img src="~/Anh TheThao/Nike/Basketball_N/LeBron NXXT Gen AMPD EP-FCOLOR1.JPG" alt="" style="width: 130px; height:140px;" /></a></div>
+                            <div class="prod_price"><span class="reduce">1,250,000 đ</span> <span class="price">999,000 đ</span></div>
+                        </div>
+                    </div>
+                </div>
+                <!--     <div class="border_box">
+                <input type="text" name="newsletter" class="newsletter_input" value="your email" />
+                <a href="#" class="join">subscribe</a>
+                </div> -->
+
+
+                <div class="border_box1 shake-effect" style="margin-top:20px;">
+                    <div class="title">Siêu SALE Tháng 6</div>
+                    <div class="product_title"><a style="font-weight: bold !important; color:white;" href="~/SanPham/ChiTietSanPham?id=54">Nike G.T. Jump 2 EP</a></div>
+                    <div class="product_img_hot"><a href="~/SanPham/ChiTietSanPham?id=54"><img src="~/Anh TheThao/Nike/Basketball_N/Nike G.T. Jump 2 EP.JPG" alt="" style="width:100px;" /></a></div>
+                    <div class="prod_price_hot"><span style="color:white" class="reduce">1,400,000 đ</span> <span style="color:yellow" class="price">700,000 đ</span></div>
+                </div>
+
+            </div>
+            <!-- end of left content -->
+            <div class="center_content">
+
+                @RenderBody()
+
+            </div>
+            <!-- end of center content -->
+            <div class="right_content">
+
+                <!--Menu Phải-->
+                <div class="title_box">
+                    Thương Hiệu Hàng Đầu
+                </div>
+                <form style="text-align:center;" name="idHangsx" method="get" action="~/SanPham/DanhSachSanPham">
+                    <ul class="left_menu">
+                        <li class="odd"><button name="idHangsx" type="submit" value="1"> <img src="~/Anh TheThao/Adidas/adidas-icon.jpg" />ADIDAS</button></li>
+                        <li class="oven"><button name="idHangsx" type="submit" value="4"> <img src="~/Anh TheThao/Nike/nike-icon.jpg" />NIKE</button></li>
+                        <li class="odd"><button name="idHangsx" type="submit" value="3"> <img src="~/Anh TheThao/Puma/puma_logo.jpg" />MIZUNO</button></li>
+                        <li class="odd"><button name="idHangsx" type="submit" value="5"> <img src="~/Anh TheThao/Puma/puma_logo.jpg" />PUMA</button></li>
+                    </ul>
+                </form>
+
+
+            </div>
+            <!-- end of right content -->
+        </div>
+        <!-- end of main content -->
+    </div>
+    <div class="footer">
+        <div class="center_footer">
+            <div class="item_footer">
+                <img src="~/images/dng_logo.jpg" alt="" />
+                <div class="info text-center">
+                    <h4>Giảng viên hướng dẫn</h4>
+                    <p>Thầy Đoàn Hòa Minh</p>
+                </div>
+                <div class="info text-center">
+                    <h4>Giảng viên phản biện</h4>
+                    <p>Thầy Trương Hùng Chen</p>
+                </div>
+                <div class="info text-center">
+                    <h4>Sinh viên thực hiện</h4>
+                    <p>Cù Thành Đạt/Trần Vũ Cường</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- end of main_container -->
+
+</body>
+</html>

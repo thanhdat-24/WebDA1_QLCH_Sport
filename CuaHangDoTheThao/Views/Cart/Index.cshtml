@@ -1,0 +1,218 @@
+﻿@using CuaHangDoTheThao.Models
+@model CuaHangDoTheThao.Models.CartItem1
+@{
+    ViewBag.Title = "Gio hang";
+
+}
+
+
+
+<style>
+    /* Card container */
+    .card {
+        margin-top: 20px;
+        background-color: #f9f9f9;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+    }
+
+    /* Title */
+    /* Title */
+    .title h4 {
+        color: #333;
+        text-align: center; /* Căn giữa */
+        font-size: 20px; /* Kích thước lớn hơn */
+        font-weight: bold; /* Đậm */
+        text-transform: uppercase; /* Chuyển đổi thành chữ in hoa */
+    }
+
+
+    /* Cart item row */
+    .cart .row {
+        margin-bottom: 15px;
+    }
+
+        /* Cart item image */
+        .cart .row img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* Cart item details */
+        .cart .row .main {
+            align-items: center;
+        }
+
+        /* Cart item price */
+        .cart .row .price {
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+    /* Back to shop link */
+    .back-to-shop {
+        margin-top: 20px;
+    }
+
+    /* Summary container */
+    .summary {
+        background-color: #fff;
+        border-radius: 10px;
+        padding: 20px;
+        box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+    }
+
+        /* Summary title */
+        .summary h5 {
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        /* Summary total row */
+        .summary .row {
+            margin-bottom: 10px;
+        }
+
+            /* Summary total price */
+            .summary .row .price {
+                font-size: 18px;
+                font-weight: bold;
+            }
+
+    /* Shipping address dropdown */
+    summary select {
+        margin-bottom: 10px;
+        width: 100%;
+        padding: 5px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        background-color: #fff;
+    }
+
+    /* Discount code input */
+    summary input[type="text"] {
+        margin-bottom: 10px;
+        width: 100%;
+        padding: 5px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+
+    /* Checkout button */
+    .summary .btn-outline-primary {
+        display: block;
+        width: 100%;
+        padding: 10px;
+        text-align: center;
+        border: 1px solid #007bff;
+        border-radius: 5px;
+        background-color: #007bff;
+        color: #fff;
+        font-size: 18px;
+        font-weight: bold;
+        text-decoration: none;
+    }
+
+        .summary .btn-outline-primary:hover {
+            background-color: #0056b3;
+        }
+</style>
+
+@if (ViewBag.Message != null)
+{
+    <div class="alert alert-info">
+        <h2 style="text-align:center;color:red">@ViewBag.Message <img src="~/images/shopping-cart-off-outline-sharp.jpg" /></h2>
+        <a class="text-warning" href="~/SanPham/DanhSachSanPham">&leftarrow; Xem Thêm Sản Phẩm</a>
+    </div>
+}
+else
+{
+    <div class="card">
+        <div class="row">
+            <div class="col-md-8 cart">
+                <div class="title">
+                    <div class="row">
+                        <div class="col">
+                            <h4>Giỏ Hàng Của Bạn</h4>
+                        </div>
+                    </div>
+                </div>
+
+                @foreach (var item in Model.Items)
+                {
+
+                    <div class="row border-top border-bottom">
+                        <div class="row main align-items-center">
+                            <div class="col-2">
+                                <img src="~/@item._giay_shopping.Anh" style="width:70px" />
+                            </div>
+                            <div class="col">
+                                <div class="row">
+                                    <a href="~/SanPham/ChiTietSanPham?id=@item._giay_shopping.IDSanPham"><span class="blue">@item._giay_shopping.TenSanPham</span></a>
+                                </div>
+                                <div class="row text-muted">
+                                    <a href="~/SanPham/ChiTietSanPham?id=@item._giay_shopping.idLoaiSP">@item._giay_shopping.LoaiSanPham.TenLoaiSP</a>
+                                </div>
+                            </div>
+                            <div class="col">
+                                @using (Html.BeginForm("CapNhat_SoLuong", "ShoppingCart"))
+                                {
+                                    <input name="ID_SanPham" type="hidden" value="@item._giay_shopping.IDSanPham" />
+                                    <input name="Quantyti" min="1" style="width:60px" type="number" value="@item._soluong_shopping" /> <br />
+                                    <input type="submit" value="Update" />
+                                }
+                            </div>
+                            <div class="col">
+                                <span class="price">@string.Format("{0:0#,0}", item._giay_shopping.GiaKhuyenMai) đ</span>
+                                <a class="fa-solid fa-trash" href="/ShoppingCart/XoaGioHang/@item._giay_shopping.IDSanPham"></a>
+                            </div>
+                        </div>
+                    </div>
+                }
+
+                <div class="back-to-shop">
+                    <a class="nav text-warning" href="~/SanPham/DanhSachSanPham">&leftarrow; Xem Thêm Sản Phẩm</a>
+                </div>
+            </div>
+
+            <div class="col-md-4 summary">
+                <div><h5><b>Chi Tiết</b></h5></div>
+                <hr>
+                <div class="row">
+                    <div class="col" style="padding-left:0;">THÀNH TIỀN</div>
+                    <div class="col text-right">
+                        <span class="price">@string.Format("{0:0#,0}", @Model.TongGiaTien()) đ</span>
+                    </div>
+                </div>
+
+                @using (Html.BeginForm("ThanhToanDonHang", "ShoppingCart", FormMethod.Post))
+                {
+                    <label>Địa Chỉ</label>
+                    <select name="ShippingAddress">
+                        <option class="text-muted" value="Cần Thơ">Cần Thơ</option>
+                        <option class="text-muted" value="An Giang">An Giang</option>
+                        <option class="text-muted" value="Hà Nội">Hà Nội</option>
+                        <option class="text-muted" value="TP. Hồ Chí Minh">TP. Hồ Chí Minh</option>
+                        <option class="text-muted" value="Cà Mau">Cà Mau</option>
+                        <option class="text-muted" value="Đồng Tháp">Đồng Tháp</option>
+                    </select>
+                    <div class="form-group">
+                        <label>Địa chỉ</label>
+                        <input name="address" required class="form-control" />
+                    </div>
+                    <p>Mã Giảm Giá</p>
+                    <input id="code" placeholder="Enter your code">
+
+                }
+                <div class="row" style="border-top: 1px solid rgba(0,0,0,.1); padding: 2vh 0;">
+                    <div class="col">Tổng Giá :</div>
+                    <div class="col text-right">
+                        <span class="price">@string.Format("{0:0#,0}", @Model.TongGiaTien()) đ</span>
+                    </div>
+                    <a href="~/ShoppingCart/ThanhToanDonHang" class="btn btn-outline-primary">Thanh Toán</a>
+                </div>
+            </div>
+        </div>
+    </div>
+}

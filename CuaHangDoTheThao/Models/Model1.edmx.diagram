@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="8d30dde3b3fd49dba243a877f31b6860" Name="Diagram1" ZoomLevel="67">
+        <EntityTypeShape EntityType="EASportStoreModel.BinhLuan" Width="1.5" PointX="4.875" PointY="3.875" />
+        <EntityTypeShape EntityType="EASportStoreModel.ChiTietDatHang" Width="1.5" PointX="6.625" PointY="1.875" />
+        <EntityTypeShape EntityType="EASportStoreModel.DatHang" Width="1.5" PointX="6.75" PointY="5.375" />
+        <EntityTypeShape EntityType="EASportStoreModel.HangSanXuat" Width="1.5" PointX="0.75" PointY="3.625" />
+        <EntityTypeShape EntityType="EASportStoreModel.LoaiSanPham" Width="1.5" PointX="0.75" PointY="1.125" />
+        <EntityTypeShape EntityType="EASportStoreModel.LoaiUser" Width="1.5" PointX="2.625" PointY="8.625" />
+        <EntityTypeShape EntityType="EASportStoreModel.NhaCungCap" Width="1.5" PointX="0.5" PointY="5.5" />
+        <EntityTypeShape EntityType="EASportStoreModel.PhuongThucThanhToan" Width="1.5" PointX="3.125" PointY="0.5" />
+        <EntityTypeShape EntityType="EASportStoreModel.SanPham" Width="1.5" PointX="3" PointY="2.75" />
+        <EntityTypeShape EntityType="EASportStoreModel.User" Width="1.5" PointX="4.625" PointY="7.625" />
+        <AssociationConnector Association="EASportStoreModel.FK_BinhLuan_SanPham" />
+        <AssociationConnector Association="EASportStoreModel.FK_BinhLuan_Users" />
+        <AssociationConnector Association="EASportStoreModel.FK_ChiTietDatHang_DatHang1" />
+        <AssociationConnector Association="EASportStoreModel.FK_ChiTietDatHang_PhuongThucThanhToan" />
+        <AssociationConnector Association="EASportStoreModel.FK_ChiTietDatHang_SanPham1" />
+        <AssociationConnector Association="EASportStoreModel.FK_DatHang_Users1" />
+        <AssociationConnector Association="EASportStoreModel.FK_SanPham_HangSanXuat1" />
+        <AssociationConnector Association="EASportStoreModel.FK_SanPham_LoaiSanPham1" />
+        <AssociationConnector Association="EASportStoreModel.FK_Users_LoaiUsers" />
+        <AssociationConnector Association="EASportStoreModel.FK_SanPham_NhaCungCap" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

@@ -1,0 +1,91 @@
+﻿
+@{
+    ViewBag.Title = "GioiThieu";
+    Layout = "~/Views/Shared/layout.cshtml";
+}
+
+<link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css" />
+<link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css" />
+<body class="body_intro">
+    <div class="header_intro">
+        <h1>Shop Giày Thể Thao EA Sport</h1>
+        <nav>
+            <ul>
+                <li><a href="#about">Giới thiệu</a></li>
+                <li><a href="#warranty">Chính sách bảo hành</a></li>
+                <li><a href="#stores">Thông tin cửa hàng</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <main class="main_gioithieu">
+        <div class="sec_intro" >
+            <section id="about">
+                <h2>Giới thiệu về thương hiệu</h2>
+                <p>Shop Giày Thể Thao EA Sport tự hào là nơi cung cấp những đôi giày thể thao chính hãng, chất lượng cao, mang lại sự thoải mái và phong cách cho mọi người. Chúng tôi luôn cập nhật những mẫu giày mới nhất từ các thương hiệu nổi tiếng trên thế giới.</p>
+                <div class="item_intro1">
+                    <img style="height:130px;"src="~/images/intro1.jpg" alt="Hình giới thiệu 1" />
+                    <img style="height:130px" src="~/images/intro2.jpg" alt="Hình giới thiệu 2" />
+                    <img style="height:130px" src="~/images/intro3.jpg" alt="Hình giới thiệu 3" />
+                    <img style="height:130px" src="~/images/intro4.jpg" alt="Hình giới thiệu 4" />
+                    <img style="height:130px" src="~/images/intro5.jpg" alt="Hình giới thiệu 5" />
+                    <img style="height:130px" src="~/images/intro6.jpg" alt="Hình giới thiệu 6" />
+                    <img style="height:130px" src="~/images/intro7.jpg" alt="Hình giới thiệu 7" />
+                    <img style="height:130px" src="~/images/intro8.jpg" alt="Hình giới thiệu 8" />
+                </div>
+
+            </section>
+        </div>
+
+        <div class="sec_intro">
+            <section id="warranty">
+                <h2>Chính sách bảo hành, bảo dưỡng và tân trang</h2>
+                <ul>
+                    <li><strong>Bảo hành:</strong> Tất cả sản phẩm đều được bảo hành trong vòng 12 tháng kể từ ngày mua hàng.</li>
+                    <li><strong>Bảo dưỡng:</strong> Chúng tôi cung cấp dịch vụ bảo dưỡng định kỳ để giữ cho giày của bạn luôn mới mẻ và bền bỉ.</li>
+                    <li><strong>Tân trang:</strong> Dịch vụ tân trang giúp làm mới những đôi giày cũ, mang lại diện mạo hoàn toàn mới cho đôi giày mà bạn sở hữu.</li>
+                </ul>
+                <div class="item_intro">
+                    <img src="~/images/tantrang1.jpg" alt="Hình tân trang 1">
+                    <img src="~/images/tantrang2.jpg" alt="Hình tân trang 2">
+                    <img src="~/images/tantrang3.jpg" alt="Hình tân trang 3" />
+                    <img src="~/images/tantrang4.jpg" alt="Hình tân trang 4" />
+                </div>
+
+            </section>
+        </div>
+
+        <div class="sec_intro">
+            <section id="stores">
+                <h2>Thông tin cửa hàng</h2>
+                <p>Hệ thống cửa hàng của chúng tôi hiện có mặt tại nhiều tỉnh thành trên cả nước:</p>
+                <ul>
+                    <li>Cần Thơ: Hẻm 132, Đường 3/2, Ninh Kiều</li>
+                    <li>TP. Hồ Chí Minh: 456 Đường DEF, Quận LMN</li>
+
+                </ul>
+                <p style="color:red">Giờ mở cửa: 9:00 - 21:00 (Thứ 2 - Chủ Nhật)</p>
+                <div class="item_intro">
+                    <img src="" alt="Ảnh Cửa Hàng 1">
+                    
+                </div>
+            </section>
+        </div>
+
+    </main>
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+    <script type="text/javascript">
+        $(document).ready(function () {
+            $('.item_intro1').slick({
+                infinite: true,
+                slidesToShow: 4, // Số lượng hình ảnh hiển thị trên một slide
+                slidesToScroll: 1,
+                autoplay: true,
+                autoplaySpeed: 2000,
+                arrows: false, // Ẩn các nút điều hướng
+                dots: false // Ẩn các chấm điều hướng
+            });
+        });
+    </script>
+</body>

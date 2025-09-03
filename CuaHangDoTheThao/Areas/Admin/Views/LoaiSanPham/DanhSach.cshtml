@@ -1,0 +1,64 @@
+﻿@model IEnumerable<CuaHangDoTheThao.Models.LoaiSanPham>
+
+@{
+    ViewBag.Title = "Danh sách loại sản phẩm";
+    Layout = "~/Areas/Admin/Views/Shared/_Layout_admin.cshtml";
+}
+
+<div class="container" style="margin:100px 0px;">
+    <div class="row">
+        <div class="col-md-12">
+            <h3>Danh sách loại sản phẩm</h3>
+           
+            <div class="title_box"><a class="title_box" href="~/Admin/LoaiSanPham/Create">Thêm Loại Sản Phẩm </a></div>
+            <table class="styled-table">
+                <thead>
+                    <tr>
+                        <th>ID Loại</th>
+                        <th>Tên Loại</th>
+                        <th>Trạng Thái</th>
+                        <th>Hành động</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <td>@Html.DisplayFor(modelItem => item.IDLoaiSP)</td>
+                            <td>@Html.DisplayFor(modelItem => item.TenLoaiSP)</td>
+                            <td>@Html.DisplayFor(modelItem => item.TrangThai)</td>
+                            <td>
+                                <a href="~/Admin/LoaiSanPham/Edit?id=@item.IDLoaiSP" class="action-link">Sửa</a>
+                                <a href="#" onclick="xoaLoaiSP(@item.IDLoaiSP)" class="action-link">Xóa</a>
+                                <a href="~/Admin/LoaiSanPham/Detail?id=@item.IDLoaiSP" class="action-link">Chi tiết</a>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+@section script{
+    <script>
+        var xoaLoaiSP= function(id)
+        {
+            if (confirm("Bạn có muốn xóa hay không") == true) {
+                location.href = '/Admin/LoaiSanPham/Delete?id=' + id;
+            }
+        }
+    </script>
+}
+@section search{
+    <li class="sidebar-search">
+        <form action="~/Admin/LoaiSanPham/DanhSach" method="post" class="input-group custom-search-form">
+            <input type="text" class="form-control" name="name" placeholder="Search..." autocomplete="off">
+            <span class="input-group-btn">
+                <button class="btn btn-primary" type="submit">
+                    <i class="fa fa-search"></i>
+                </button>
+            </span>
+        </form>
+        <!-- /input-group -->
+    </li>
+}

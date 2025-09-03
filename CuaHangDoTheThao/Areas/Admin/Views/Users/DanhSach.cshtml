@@ -1,0 +1,81 @@
+﻿@model IEnumerable<CuaHangDoTheThao.Models.User>
+
+@{
+    ViewBag.Title = "Danh sách User";
+    Layout = "~/Areas/Admin/Views/Shared/_Layout_admin.cshtml";
+}
+
+<div class="container" style="margin:100px 0px;">
+    <div class="row">
+        <div class="col-md-12">
+            <h3>Danh sách User</h3>
+
+            <div class="title_box"><a class="title_box" href="~/Admin/Users/DangKy">Thêm Tài Khoản </a></div>
+            <table class="styled-table">
+                <thead>
+                    <tr>
+                        <th>Tên tài khoản</th>
+                        <th>Mật khẩu</th>
+                        <th>Họ tên</th>
+                        <th>Email</th>
+                        <th>Số điện thoại</th>
+                        <th>Địa chỉ</th>
+                        <th>Ảnh</th>
+                        <th>Trạng thái</th>
+                        <th>Loại TK</th>
+                        <th>Hành động</th>
+                        <th>Đơn hàng</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                    <tr>
+                        <td>@Html.DisplayFor(modelItem => item.TenTaiKhoan)</td>
+                        <td>@Html.DisplayFor(modelItem => item.MatKhau)</td>
+                        <td>@Html.DisplayFor(modelItem => item.HoTen)</td>
+                        <td>@Html.DisplayFor(modelItem => item.Email)</td>
+                        <td>@Html.DisplayFor(modelItem => item.SoDienThoai)</td>
+                        <td>@Html.DisplayFor(modelItem => item.DiaChi)</td>
+                        <td><img src="~/@item.Anh" style="height:100px;width:100px" /></td>
+                        <td>@Html.DisplayFor(modelItem => item.TrangThai)</td>
+                        <td>@Html.DisplayFor(modelItem => item.LoaiUser.TenLoai)</td>
+                        <td>
+                         
+                            <a href="~/Admin/Users/Edit?id=@item.ID_US" class="btn btn-sm btn-primary"><i class="fa-solid fa-pen"></i></a><br />
+                            <a href="#" onclick="xoaUsers(@item.ID_US)" class="btn btn-sm btn-danger"> <i class="fa-solid fa-trash"></i> </a><br />
+                            <a href="~/Admin/Users/Detail?id=@item.ID_US" class="btn btn-sm btn-info"><i class="fa-solid fa-circle-info"></i></a><br />
+                        </td>
+                        <td>
+                            <a href="~/Admin/QLDonHang/DonHangDaDat?id=@item.ID_US" class="action-link">đã đặt</a>
+                            <a href="~/Admin/QLDonHang/DonHangHoanThanh?id=@item.ID_US" class="action-link">đã hoàn thành</a>
+                        </td>
+                    </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+@section script{
+    <script>
+        var xoaUsers = function (id) {
+            if (confirm("Bạn có muốn xóa hay không") == true) {
+                location.href = '/Admin/Users/Delete?id=' + id;
+            }
+        }
+    </script>
+}
+@section search{
+    <li class="sidebar-search">
+        <form action="~/Admin/Users/DanhSach" method="post" class="input-group custom-search-form">
+            <input type="text" class="form-control" name="name" placeholder="Search..." autocomplete="off">
+            <span class="input-group-btn">
+                <button class="btn btn-primary" type="submit">
+                    <i class="fa fa-search"></i>
+                </button>
+            </span>
+        </form>
+        <!-- /input-group -->
+    </li>
+}

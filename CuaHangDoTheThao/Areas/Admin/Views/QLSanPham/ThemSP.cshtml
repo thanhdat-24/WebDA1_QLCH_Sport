@@ -1,0 +1,184 @@
+﻿@model CuaHangDoTheThao.Models.SanPham
+@using CuaHangDoTheThao.Models;
+@{
+    ViewBag.Title = "ThemSP";
+    Layout = "~/Areas/Admin/Views/Shared/_Layout_admin.cshtml";
+    EASportStoreEntities db = new EASportStoreEntities();
+}
+
+<div class="container" style="margin:100px 0px;">
+    <div class="row">
+        <div class="col-md-12">
+            <h4 style="color:red;"> Thêm mới Sản phẩm</h4>
+
+
+            @using (Html.BeginForm("ThemSP", "QLSanPham", FormMethod.Post, new { enctype = "multipart/form-data" }))
+            {
+                @Html.AntiForgeryToken()
+
+        <div class="form-horizontal">
+
+            @Html.ValidationSummary(true, "", new { @class = "text-danger" })
+            <div class="form-group">
+                <label class="control-label col-md-2" style="text-align:left;padding-left:20px;">Tên Sản Phẩm</label>
+                <div class="col-md-10">
+                    @Html.EditorFor(model => model.TenSanPham, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.TenSanPham, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label class="control-label col-md-2" style="text-align:left;padding-left:20px;">Trạng thái</label>
+                <div class="col-md-10">
+                    <div class="checkbox">
+                        @Html.EditorFor(model => model.TrangThai)
+                        @Html.ValidationMessageFor(model => model.TrangThai, "", new { @class = "text-danger" })
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label class="control-label col-md-2" style="text-align:left;padding-left:20px;">Hình ảnh</label>
+                <div class="col-md-10">
+                    <input type="file" name="FileAnh" />
+                    @*@Html.EditorFor(model => model.Anh, new { htmlAttributes = new { @class = "form-control" } })*@
+                    @Html.ValidationMessageFor(model => model.Anh, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            @*<div class="form-group">
+            @Html.LabelFor(model => model.ListAnh, htmlAttributes: new { @class = "control-label col-md-2" })
+            <div class="col-md-10">
+                @Html.EditorFor(model => model.ListAnh, new { htmlAttributes = new { @class = "form-control" } })
+                @Html.ValidationMessageFor(model => model.ListAnh, "", new { @class = "text-danger" })
+            </div>
+        </div>*@
+            <div class="form-group">
+                <label class="control-label col-md-2" style="text-align:left;padding-left:20px;">Giá Nhập</label>
+                <div class="col-md-10">
+                    @Html.EditorFor(model => model.GiaVon, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.GiaVon, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label class="control-label col-md-2" style="text-align:left;padding-left:20px;">Giá</label>
+                <div class="col-md-10">
+                    @Html.EditorFor(model => model.Gia, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.Gia, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label class="control-label col-md-2" style="text-align:left;padding-left:20px;">Giá khuyến mãi</label>
+                <div class="col-md-10">
+                    @Html.EditorFor(model => model.GiaKhuyenMai, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.GiaKhuyenMai, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label class="control-label col-md-2" style="text-align:left;padding-left:20px;">Size</label>
+                <div class="col-md-10">
+                    @Html.EditorFor(model => model.Size, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.Size, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label class="control-label col-md-2" style="text-align:left;padding-left:20px;">Màu sắc</label>
+                <div class="col-md-10">
+                    @Html.EditorFor(model => model.MauSac, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.MauSac, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label class="control-label col-md-2" style="text-align:left;padding-left:20px;">Số lượng</label>
+                <div class="col-md-10">
+                    @Html.EditorFor(model => model.SoLuong, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.SoLuong, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label class="control-label col-md-2" style="text-align:left;padding-left:20px;">Bảo hành</label>
+                <div class="col-md-10">
+                    @Html.EditorFor(model => model.BaoHanh, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.BaoHanh, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label class="control-label col-md-2" style="text-align:left;padding-left:20px;">Chi tiết sản phẩm</label>
+                <div class="col-md-10">
+                    @Html.EditorFor(model => model.ThongTinSanPham, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.ThongTinSanPham, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+
+                @Html.LabelFor(model => model.idNCC, "Nhà Cung Cấp", htmlAttributes: new { @class = "control-label col-md-2" })
+                <div class="col-md-10">
+                    @{
+                        var nhacc = db.NhaCungCaps.ToList();
+                        <select name="idNCC" class="form-control">
+                            @foreach (var item in nhacc)
+                            {
+                                <option value="@item.IDNCC">@item.TenNhaCungCap</option>
+                            }
+                        </select>
+                    }
+                    @Html.ValidationMessageFor(model => model.idNCC, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(model => model.idLoaiSP, "Loại Sản Phẩm", htmlAttributes: new { @class = "control-label col-md-2" })
+                <div class="col-md-10">
+                    @{
+                        var loaisp = db.LoaiSanPhams.ToList();
+                        <select name="idLoaiSP">
+                            <option value="">---Loại sản phẩm---</option>
+                            @foreach (var item in loaisp)
+                            {
+                                <option value="@item.IDLoaiSP">@item.TenLoaiSP</option>
+                            }
+                        </select>
+                    }
+                    @Html.ValidationMessageFor(model => model.idLoaiSP, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label class="control-label col-md-2" style="text-align:left;padding-left:20px;">Tên hãng sản xuất</label>
+                <div class="col-md-10">
+                    @{
+                        var HangSX = db.HangSanXuats.ToList();
+                        <select name="idHangSanXuat" class="form-control">
+                            @foreach (var item in HangSX)
+                            {
+                                <option value="@item.ID">@item.TenHangSanXuat</option>
+                            }
+                        </select>
+                    }
+                    @*@Html.DropDownList("idHangSanXuat", null, htmlAttributes: new { @class = "form-control" })*@
+                    @Html.ValidationMessageFor(model => model.idHangSanXuat, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                <div class="col-md-offset-2 col-md-10">
+                    <input type="submit" value="Create" class="btn btn-default" />
+                </div>
+            </div>
+        </div>
+            }
+
+            <div>
+                @Html.ActionLink("Back to List", "Index")
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,122 @@
+﻿@model CuaHangDoTheThao.Models.User
+@using CuaHangDoTheThao.Models;
+@{
+    ViewBag.Title = "Thêm User";
+    Layout = "~/Areas/Admin/Views/Shared/_Layout_admin.cshtml";
+    CuaHangDoTheThao.Models.EASportStoreEntities db = new CuaHangDoTheThao.Models.EASportStoreEntities();
+}
+
+<div class="container" style="margin:100px 0px;">
+    <div class="row">
+        <div class="col-md-12">
+            <h4 style="color:red;"> Thêm mới User</h4>
+
+
+            @using (Html.BeginForm("DangKy", "Users", FormMethod.Post, new { enctype = "multipart/form-data" }))
+            {
+                @Html.AntiForgeryToken()
+
+                <div class="form-horizontal">
+
+                    @Html.ValidationSummary(true, "", new { @class = "text-danger" })
+                    <div class="form-group">
+                        <label class="control-label col-md-2" style="text-align:left;padding-left:20px;">Tên tài khoản</label>
+                        <div class="col-md-10">
+                            @Html.EditorFor(model => model.TenTaiKhoan, new { htmlAttributes = new { @class = "form-control", autocomplete = "off" } })
+                            @Html.ValidationMessageFor(model => model.TenTaiKhoan, "", new { @class = "text-danger" })
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="control-label col-md-2" style="text-align:left;padding-left:20px;">Mật khẩu</label>
+                        <div class="col-md-10">
+                            @Html.EditorFor(model => model.MatKhau, new { htmlAttributes = new { @class = "form-control", type = "password" } })
+                            @Html.ValidationMessageFor(model => model.MatKhau, "", new { @class = "text-danger" })
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="control-label col-md-2" style="text-align:left;padding-left:20px;">Họ tên</label>
+                        <div class="col-md-10">
+                            @Html.EditorFor(model => model.HoTen, new { htmlAttributes = new { @class = "form-control", autocomplete = "off" } })
+                            @Html.ValidationMessageFor(model => model.HoTen, "", new { @class = "text-danger" })
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="control-label col-md-2" style="text-align:left;padding-left:20px;">Email</label>
+                        <div class="col-md-10">
+                            @Html.EditorFor(model => model.Email, new { htmlAttributes = new { @class = "form-control", autocomplete = "off" } })
+                            @Html.ValidationMessageFor(model => model.Email, "", new { @class = "text-danger" })
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="control-label col-md-2" style="text-align:left;padding-left:20px;">Số điện thoại</label>
+                        <div class="col-md-10">
+                            @Html.EditorFor(model => model.SoDienThoai, new { htmlAttributes = new { @class = "form-control", autocomplete = "off" } })
+                            @Html.ValidationMessageFor(model => model.SoDienThoai, "", new { @class = "text-danger" })
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="control-label col-md-2" style="text-align:left;padding-left:20px;">Địa chỉ</label>
+                        <div class="col-md-10">
+                            @Html.EditorFor(model => model.DiaChi, new { htmlAttributes = new { @class = "form-control", autocomplete = "off" } })
+                            @Html.ValidationMessageFor(model => model.DiaChi, "", new { @class = "text-danger" })
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="control-label col-md-2" style="text-align:left;padding-left:20px;">Hình ảnh</label>
+                        <div class="col-md-10">
+                            <input type="file" name="FileAnh" />
+                            @Html.ValidationMessageFor(model => model.Anh, "", new { @class = "text-danger" })
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="control-label col-md-2" style="text-align:left;padding-left:20px;">Trạng thái</label>
+                        <div class="col-md-2">
+                            <select name="TrangThai" class="form-control">
+                                <option value="true">True</option>
+                                <option value="false">False</option>
+                            </select>
+                            @*<div class="checkbox">*@
+                            @*@Html.EditorFor(model => model.TrangThai)*@
+                            @Html.ValidationMessageFor(model => model.TrangThai, "", new { @class = "text-danger" })
+                            @*</div>*@
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="control-label col-md-2" style="text-align:left;padding-left:20px;">Loại Users</label>
+
+                        <div class="col-md-10">
+                            @{
+                                var loaiuser = db.LoaiUsers.ToList();
+                                <select name="idLoaiUsers" class="checkbox">
+                                    <option value="0">No Set</option>
+                                    @foreach (var item in loaiuser)
+                                    {
+                                        <option value="@item.IDLoaiUser">@item.TenLoai</option>
+                                    }
+                                </select>
+                            }
+                            @Html.ValidationMessageFor(model => model.idLoaiUsers, "", new { @class = "text-danger" })
+
+
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <div class="col-md-offset-2 col-md-10">
+                            <input style="background-color:lawngreen;" type="submit" value="Lưu" class="btn btn-default" />
+                        </div>
+                    </div>
+                </div>
+            }
+
+        </div>
+    </div>
+</div>

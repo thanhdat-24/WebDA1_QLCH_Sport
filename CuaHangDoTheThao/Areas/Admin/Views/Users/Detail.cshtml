@@ -1,0 +1,82 @@
+﻿@model CuaHangDoTheThao.Models.User
+
+@{
+    ViewBag.Title = "Chi tiết User";
+    Layout = "~/Areas/Admin/Views/Shared/_Layout_admin.cshtml";
+}
+
+<h2>Chi tiết User</h2>
+
+<div>
+
+    <dl class="dl-horizontal" width="100%" cellspacing="0">
+        <dt style="padding-bottom : 10px;text-align:left">
+            Tên tài khoản:
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.TenTaiKhoan)
+        </dd>
+
+        <dt style="padding-bottom : 10px;text-align:left">
+            Loại tài khoản:
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.LoaiUser.TenLoai)
+        </dd>
+
+        <dt style="padding-bottom : 10px;text-align:left">
+            Họ tên:
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.HoTen)
+        </dd>
+
+        <dt style="padding-bottom : 10px;text-align:left">
+            Email:
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Email)
+        </dd>
+
+        <dt style="padding-bottom : 10px;text-align:left">
+            Số điện thoại:
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.SoDienThoai)
+        </dd>
+
+        <dt style="padding-bottom : 10px;text-align:left">
+            Địa chỉ:
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.DiaChi)
+        </dd>
+
+        <dt style="padding-bottom:10px;text-align:left">
+            Hình ảnh:
+        </dt>
+
+        <dd>
+            <img src="~/@Html.DisplayFor(model => model.Anh)" style="width:100px;height:100px" />
+        </dd>
+
+        <dt style="padding-top : 20px;text-align:left">
+            Trạng thái
+        </dt>
+
+        <dd style="padding-top : 20px;">
+            @Html.DisplayFor(model => model.TrangThai)
+        </dd>
+
+    </dl>
+</div>
+<button>
+    <a href="DanhSach">Quay lại</a>
+</button>
+
